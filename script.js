@@ -2312,7 +2312,7 @@ if (tarjetaAlbum09) {
 
         musica04.addEventListener("error", function () {
             console.error(
-                "EASTER EGG 04: No se pudo cargar musica/easter-04.mp3",
+                "EASTER EGG 04: No se pudo cargar MUSICA/easter-04.mp3",
                 musica04.error
             );
         });
