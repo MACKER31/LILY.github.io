@@ -214,7 +214,7 @@ document.addEventListener("DOMContentLoaded", function () {
             reproduccion.catch(function(error) {
 
                 console.error(
-                    "No se pudo reproducir musica/easter-07.mp3:",
+                    "No se pudo reproducir MUSICA/easter-07.mp3:",
                     error
                 );
 
