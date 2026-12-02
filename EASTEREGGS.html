@@ -1,0 +1,578 @@
+
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>LILY SUGAR</title>
+
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="easter-07.css">
+</head>
+
+<body>
+
+    <header class="encabezado">
+        <h1>LILY SUGAR ♡</h1>
+
+        <nav>
+            <a href="index.html">INICIO</a>
+            <a href="EASTEREGGS.html">EASTER EGG</a>
+            <a href="ERROR.html">FUERA DE SERVICIO</a>
+        </nav>
+    </header>
+
+    <!-- =====================================
+         TRES ESCONDITES SECRETOS
+    ====================================== -->
+
+    <div class="escondites-lily">
+
+        <button class="escondite-lily escondite-02"
+                data-escondite="2"
+                aria-label="Descubrir secreto">
+            ♡
+        </button>
+
+        <button class="escondite-lily escondite-05"
+                data-escondite="5"
+                aria-label="Descubrir secreto">
+            💌
+        </button>
+
+        <button class="escondite-lily escondite-07"
+                data-escondite="7"
+                aria-label="Descubrir rompecabezas">
+            🦋
+        </button>
+
+        <!-- DECORACIONES -->
+        <span class="adorno-lily adorno-1">♡</span>
+        <span class="adorno-lily adorno-2">✧</span>
+        <span class="adorno-lily adorno-3">♥</span>
+        <span class="adorno-lily adorno-4">✦</span>
+        <span class="adorno-lily adorno-5">🦋</span>
+        <span class="adorno-lily adorno-6">✩</span>
+        <span class="adorno-lily adorno-7">5</span>
+        <span class="adorno-lily adorno-8">♡</span>
+
+        <!-- CORAZONES DECORATIVOS -->
+        <span class="adorno-lily corazon-extra corazon-9">♡</span>
+        <span class="adorno-lily corazon-extra corazon-10">5</span>
+        <span class="adorno-lily corazon-extra corazon-11">♡</span>
+        <span class="adorno-lily corazon-extra corazon-12">♥</span>
+        <span class="adorno-lily corazon-extra corazon-13">♡</span>
+        <span class="adorno-lily corazon-extra corazon-14">♥</span>
+        <span class="adorno-lily corazon-extra corazon-15">♡</span>
+        <span class="adorno-lily corazon-extra corazon-16">♥</span>
+        <span class="adorno-lily corazon-extra corazon-17">♡</span>
+        <span class="adorno-lily corazon-extra corazon-18">♥</span>
+        <span class="adorno-lily corazon-extra corazon-19">♡</span>
+        <span class="adorno-lily corazon-extra corazon-20">♥</span>
+
+        <!-- MARIPOSAS DECORATIVAS -->
+        <span class="adorno-lily mariposa-extra mariposa-1">🦋</span>
+        <span class="adorno-lily mariposa-extra mariposa-2">🦋</span>
+        <span class="adorno-lily mariposa-extra mariposa-3">🦋</span>
+        <span class="adorno-lily mariposa-extra mariposa-4">🦋</span>
+        <span class="adorno-lily mariposa-extra mariposa-5">🦋</span>
+        <span class="adorno-lily mariposa-extra mariposa-6">🦋</span>
+        <span class="adorno-lily mariposa-extra mariposa-7">🦋</span>
+        <span class="adorno-lily mariposa-extra mariposa-8">🦋</span>
+        <span class="adorno-lily mariposa-extra mariposa-9">🦋</span>
+        <span class="adorno-lily mariposa-extra mariposa-10">🦋</span>
+
+    </div>
+
+    <!-- =====================================
+         CONTENIDO PRINCIPAL
+    ====================================== -->
+
+    <main class="album-easter">
+
+        <section class="titulo-easter">
+            <h2>♡ SUGAR EASTER EGGS ♡</h2>
+
+            <p>
+                Pequeños secretos, grandes sorpresas...
+                ¿Podrás encontrarlos todos?
+            </p>
+        </section>
+
+        <!-- PROGRESO -->
+        <section class="progreso-easter">
+
+            <h3>MI COLECCIÓN</h3>
+
+            <div class="contador-easter">
+                <span id="easterEncontrados">0</span>
+                /
+                <span id="easterTotal">9</span>
+            </div>
+
+            <p>Secretos descubiertos</p>
+
+            <div class="barra-easter">
+                <div id="progresoEaster"></div>
+            </div>
+
+        </section>
+
+        <!-- =====================================
+             ÁLBUM DE SECRETOS
+        ====================================== -->
+
+        <section class="coleccion-easter">
+
+            <div class="tarjeta-easter bloqueado" data-egg-id="1">
+                <div class="imagen-easter">?</div>
+                <h3>SECRETO 01</h3>
+                <p>Algo espera ser descubierto...</p>
+            </div>
+
+            <div class="tarjeta-easter bloqueado" data-egg-id="2">
+                <div class="imagen-easter">?</div>
+                <h3>SECRETO 02</h3>
+                <p>Algo espera ser descubierto...</p>
+            </div>
+
+            <div class="tarjeta-easter bloqueado" data-egg-id="3">
+                <div class="imagen-easter">?</div>
+                <h3>SECRETO 03</h3>
+                <p>Algo espera ser descubierto...</p>
+            </div>
+
+            <div class="tarjeta-easter bloqueado" data-egg-id="4">
+                <div class="imagen-easter">?</div>
+                <h3>SECRETO 04</h3>
+                <p>Algo espera ser descubierto...</p>
+            </div>
+
+            <div class="tarjeta-easter bloqueado" data-egg-id="5">
+                <div class="imagen-easter">?</div>
+                <h3>SECRETO 05</h3>
+                <p>Algo espera ser descubierto...</p>
+            </div>
+
+            <div class="tarjeta-easter bloqueado" data-egg-id="6">
+                <div class="imagen-easter">?</div>
+                <h3>SECRETO 06</h3>
+                <p>Algo espera ser descubierto...</p>
+            </div>
+
+            <!-- EASTER EGG 07 -->
+            <div class="tarjeta-easter bloqueado" data-egg-id="7">
+                <div class="imagen-easter" id="imagenEaster07">?</div>
+                <h3>SECRETO 07</h3>
+                <p>Un recuerdo que espera ser reconstruido...</p>
+            </div>
+
+            <!-- EASTER EGG 08 -->
+            <div class="tarjeta-easter bloqueado" data-egg-id="8">
+                <div class="imagen-easter">?</div>
+                <h3>SECRETO 08</h3>
+                <p>Algo espera ser descubierto...</p>
+            </div>
+
+            <!-- EASTER EGG 09 -->
+            <div class="tarjeta-easter bloqueado" data-egg-id="9">
+                <div class="imagen-easter">?</div>
+                <h3>SECRETO 09</h3>
+                <p>Algo espera ser descubierto...</p>
+            </div>
+
+        </section>
+
+        <!-- MENSAJE FINAL -->
+        <section class="mensaje-final-easter" id="mensajeFinalEaster" hidden>
+
+            <h2>¡DESCUBRISTE LOS 9 SECRETOS! ♡</h2>
+
+            <p>
+                Has descubierto cada uno de nuestros pequeños secretos.
+                Pero todavía tengo una última sorpresa para ti...
+            </p>
+
+        </section>
+
+        <!-- VENTANA EASTER EGG 01 -->
+        <div class="nota-secreta-01" id="notaSecreta01" hidden>
+
+            <img src="imagenes/easter-01.png"
+                 alt="Una notita especial">
+
+            <button id="cerrarNota01">
+                CERRAR ♡
+            </button>
+
+        </div>
+
+    </main>
+
+    <!-- =====================================
+         VENTANA EMERGENTE EASTER EGG 07
+    ====================================== -->
+
+    <div id="ventanaPuzzle07" class="ventana-puzzle07" hidden>
+
+        <div class="contenido-ventana07">
+
+            <!-- BIENVENIDA -->
+            <section id="bienvenidaPuzzle07">
+
+                <button type="button"
+                        id="cerrarPuzzle07"
+                        class="cerrar-puzzle07"
+                        aria-label="Cerrar ventana">
+                    ×
+                </button>
+
+                <div class="decoracion-puzzle07">♡ ✨ ♡</div>
+
+                <h2>UN RECUERDO POR RECONSTRUIR</h2>
+
+                <p>
+                    Hay recuerdos que merecen volver a estar completos.
+                    ¿Te gustaría reconstruir este?
+                </p>
+
+                <div class="icono-puzzle07">🧩</div>
+
+                <button type="button"
+                        id="iniciarPuzzle07"
+                        class="boton-puzzle07">
+                    ABRIR ROMPECABEZAS ♡
+                </button>
+
+            </section>
+
+            <!-- JUEGO -->
+            <section id="juegoPuzzle07" hidden>
+
+                <button type="button"
+                        id="cerrarJuego07"
+                        class="cerrar-puzzle07"
+                        aria-label="Cerrar ventana">
+                    ×
+                </button>
+
+                <h2>RECONSTRUYE NUESTRO RECUERDO ♡</h2>
+
+                <p id="estadoPuzzle07">
+                    Arrastra cada pieza hasta su lugar correcto.
+                </p>
+
+                <div id="tableroPuzzle07"
+                     class="tablero-puzzle07">
+                </div>
+
+                <h3>PIEZAS DEL ROMPECABEZAS</h3>
+
+                <div id="contenedorPiezas07"
+                     class="contenedor-piezas07">
+                </div>
+
+            </section>
+
+            <!-- FELICITACIÓN -->
+            <section id="finalPuzzle07" hidden>
+
+                <div class="decoracion-puzzle07">♡ ✨ ♡</div>
+
+                <h2>¡LO LOGRASTE! ❤️</h2>
+
+                <p>
+                    Cada pieza volvió a encontrar su lugar.
+                    Y ahora este recuerdo está completo.
+                </p>
+
+                <img src="imagenes/rompecabezas-07.png"
+                     alt="Nuestro recuerdo reconstruido"
+                     class="imagen-final07">
+
+                <h3>HAY RECUERDOS QUE SON PARA SIEMPRE ♡</h3>
+
+                <button type="button"
+                        id="volverAlbum07"
+                        class="boton-puzzle07">
+                    VOLVER AL ÁLBUM ❤️
+                </button>
+
+            </section>
+
+        </div>
+
+    </div>
+
+    <audio id="musicaPuzzle07"
+           src="MUSICA/easter-07.mp3"
+           loop
+           preload="auto">
+    </audio>
+
+    <!-- =====================================
+         EASTER EGG 05 - LA CARTA OLVIDADA
+    ====================================== -->
+
+    <div id="ventanaCarta05" class="ventana-carta05" hidden>
+
+        <div class="contenido-carta05">
+
+            <button type="button"
+                    id="cerrarCarta05"
+                    class="cerrar-carta05"
+                    aria-label="Cerrar carta">
+                ×
+            </button>
+
+            <!-- PRESENTACIÓN -->
+            <section id="inicioCarta05" class="inicio-carta05">
+
+                <div class="decoracion-carta05">♡ ✨ ♡</div>
+
+                <h2>LA CARTA OLVIDADA</h2>
+
+                <p>Creo que hay algo que todavía no has leído...</p>
+
+                <div class="sobre-carta05" id="sobreCarta05">
+                    💌
+                </div>
+
+                <button type="button"
+                        id="abrirCarta05"
+                        class="boton-carta05">
+                    ABRIR MI CARTA ♡
+                </button>
+
+            </section>
+
+            <!-- LECTURA -->
+            <section id="lecturaCarta05" class="lectura-carta05" hidden>
+
+                <div class="decoracion-carta05">♡</div>
+
+                <h2>PARA TI, BB...</h2>
+
+                <div class="papel-carta05">
+                    <p id="textoCarta05"></p>
+                    <span id="cursorCarta05">|</span>
+                </div>
+
+                <div id="sorpresaCarta05" class="sorpresa-carta05"></div>
+
+                <button type="button"
+                        id="continuarCarta05"
+                        class="boton-carta05"
+                        hidden>
+                    CONTINUAR ♡
+                </button>
+
+                <div id="firmaCarta05" class="firma-carta05" hidden>
+                    <p>Con mucho cariño,</p>
+                    <h3>Alguien que te extraña muchísimo...</h3>
+                    <div class="corazon-final05">❤️</div>
+                </div>
+
+            </section>
+
+        </div>
+
+    </div>
+
+    <audio id="musicaCarta05"
+           src="MUSICA/easter-05.mp3"
+           preload="auto"
+           loop>
+    </audio>
+
+    <!-- MENSAJE PNG -->
+    <div class="mensaje-png-lily">
+
+        <div class="burbuja-png-lily">
+            RECUERDA BB, HAY MARIPOSAS ESPECIALES, ¿SABÍAS? ♡
+        </div>
+
+        <img src="imagenes/mariposa-mensaje.png"
+             alt="Mensaje especial">
+
+    </div>
+
+    <!-- =====================================
+         EASTER EGG 02: JARDÍN MÁGICO DE LIRIOS
+    ====================================== -->
+
+    <div id="ventanaLirios02" class="ventana-lirios02">
+
+        <button id="cerrarLirios02"
+                class="cerrar-lirios02"
+                aria-label="Cerrar jardín">
+            &times;
+        </button>
+
+        <div class="jardin-lirios02">
+
+            <div class="luz-jardin02"></div>
+            <div class="corazon-jardin02">♡</div>
+
+            <div id="floresLirios02" class="flores-lirios02"></div>
+            <div id="petalosLirios02" class="petalos-lirios02"></div>
+            <div id="destellosLirios02" class="destellos-lirios02"></div>
+
+            <div id="fraseLirios02" class="frase-lirios02">
+                Entre millones de flores, siempre te elegiría a ti.
+            </div>
+
+        </div>
+
+        <audio id="musicaLirios02"
+               src="MUSICA/easter-02.mp3"
+               preload="auto"
+               loop>
+        </audio>
+
+    </div>
+
+    <!-- =====================================
+         EASTER EGG 06 - VENTANA DEL REGALO
+    ====================================== -->
+
+    <div id="ventanaEaster06" class="ventana-easter06">
+
+        <button
+            type="button"
+            id="cerrarEaster06"
+            class="cerrar-easter06"
+            aria-label="Cerrar ventana">
+            ✕
+        </button>
+
+        <div class="contenido-easter06">
+
+            <p class="titulo-regalo06">Tengo algo para ti...</p>
+
+            <button
+                type="button"
+                id="regaloEaster06"
+                class="regalo-easter06">
+                🎁
+            </button>
+
+            <p class="indicacion-regalo06">
+                Hay una sorpresa esperándote 💙
+            </p>
+
+        </div>
+
+        <div
+            id="escenarioMariposas06"
+            class="escenario-mariposas06"
+            hidden>
+
+            <div
+                id="enjambreMariposas06"
+                class="enjambre-mariposas06">
+            </div>
+
+            <p
+                id="mensajeMariposas06"
+                class="mensaje-mariposas06">
+            </p>
+
+        </div>
+
+    </div>
+
+    <audio
+        id="musicaEaster06"
+        src="MUSICA/easter-06.mp3"
+        preload="auto">
+    </audio>
+
+    <!-- =========================================
+         EASTER EGG 03 - VENTANAS Y EXPERIENCIA
+    ========================================= -->
+
+    <!-- VENTANA DE LA PREGUNTA -->
+    <div id="preguntaEaster03" class="egg03-ventana" hidden>
+
+        <div class="egg03-pregunta-contenido">
+
+            <div class="egg03-corazon">♡</div>
+
+            <h2>Una pequeña pregunta...</h2>
+
+            <p>¿Cuál es la canción de BTS que más he escuchado?</p>
+
+            <input
+                type="text"
+                id="respuestaEaster03"
+                placeholder="Escribe tu respuesta..."
+                autocomplete="off"
+            >
+
+            <p id="errorEaster03" class="egg03-error"></p>
+
+            <button id="comprobarEaster03">
+                DESBLOQUEAR ♡
+            </button>
+
+            <button id="cancelarEaster03" class="egg03-boton-volver">
+                ♡ REGRESAR AL ÁLBUM
+            </button>
+
+        </div>
+
+    </div>
+
+    <!-- VENTANA DE LOS 100 PAPELITOS -->
+    <div id="experienciaEaster03" class="egg03-ventana" hidden>
+
+        <div class="egg03-experiencia">
+
+            <div class="egg03-encabezado">
+                <span class="egg03-decoracion">♡</span>
+
+                <h1>100 RAZONES</h1>
+
+                <p>
+                    Cien pequeñas razones por las que eres tan especial para mí.
+                </p>
+
+                <span class="egg03-decoracion">♡</span>
+            </div>
+
+            <div id="papelitosEaster03" class="egg03-papelitos">
+                <!-- Los 100 papelitos aparecerán aquí -->
+            </div>
+
+            <div class="egg03-final">
+                <p>Y si tuviera que volver a elegir...</p>
+                <h2>Te elegiría a ti. ♡</h2>
+            </div>
+
+            <button id="regresarEaster03" class="egg03-boton-regresar">
+                ♡ REGRESAR AL ÁLBUM ♡
+            </button>
+
+        </div>
+
+    </div>
+
+    <!-- MÚSICA DEL EASTER EGG 03 -->
+    <audio id="musicaEaster03" loop preload="auto">
+        <source src="MUSICA/easter-03.mp3" type="audio/mpeg">
+    </audio>
+
+    <!-- =====================================
+         SCRIPTS GENERALES
+    ====================================== -->
+
+    <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+
+    <script src="script.js"></script>
+    <script src="easter-07.js"></script>
+
+</body>
+</html>

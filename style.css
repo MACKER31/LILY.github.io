@@ -1,0 +1,4445 @@
+body{
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    background: linear-gradient(
+    135deg,
+    #FFF0F5 0%,
+    #F4A6C1 45%,
+    #D96C9D 100%
+);
+    color: black;
+
+
+}
+.contador {
+    width: 85%;
+    max-width: 750px;
+    margin: 40px auto;
+    padding: 30px 25px;
+    box-sizing: border-box;
+
+    background: linear-gradient(
+        135deg,
+        #C46A91,
+        #A94D78
+    );
+
+    border-radius: 25px;
+    text-align: center;
+}
+.encabezado{
+    background-color: #963B65;
+    padding: 15px;
+    display: flex;
+    margin: 15px 20px;
+    border-radius: 20px ;
+    justify-content: space-between;
+    align-items: center;
+    gap: 30px;
+} 
+.encabezado h1 {
+    margin: 0;
+    text-align: center;
+    color: white;
+    font-size: 30px;
+    font-family: Georgia;
+    font-weight: bold;
+}
+nav{
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+}
+nav a {
+    text-decoration: none;
+    color: white;
+    font-size: 25px;
+    font-family: Georgia;
+    font-weight: bold;
+}
+/* CONTADOR REGRESIVO */
+.contador {
+    width: 85%;
+    max-width: 750px;
+    margin: 40px auto;
+    padding: 30px 25px;
+
+    background: linear-gradient(
+        135deg,
+        #C46A91,
+        #A94D78
+    );
+
+    border-radius: 25px;
+    text-align: center;
+    box-shadow: 0 8px 20px rgba(84, 33, 59, 0.18);
+}
+.contador h2 {
+    color: white;
+    font-family: Georgia, serif;
+    font-size: 28px;
+    margin: 0 0 10px;
+}
+.fecha-aniversario {
+    color: #FFF0F5;
+    font-size: 16px;
+    margin-bottom: 25px;
+}
+.tiempo {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+.unidad-tiempo {
+    background-color: #7B294B;
+    color: white;
+    min-width: 100px;
+    padding: 15px 10px;
+    border-radius: 15px;
+}
+.unidad-tiempo span {
+    display: block;
+    font-size: 35px;
+    font-weight: bold;
+}
+.unidad-tiempo p {
+    font-size: 12px;
+    font-weight: bold;
+    margin: 5px 0 0;
+}
+.album {
+    width: 90%;
+    max-width: 1000px;
+    margin: 50px auto;
+    padding: 30px;
+    background-color: #FFF0F5;
+    border-radius: 25px;
+    box-sizing: border-box;
+}
+
+.album h2 {
+    color: #7B294B;
+    font-family: Georgia, serif;
+    font-size: 32px;
+    text-align: center;
+    margin-bottom: 10px;
+}
+
+.descripcion-album {
+    color: #963B65;
+    text-align: center;
+    font-size: 16px;
+    margin-bottom: 35px;
+}
+.grupo-anio {
+    margin-bottom: 40px;
+}
+
+.grupo-anio h3 {
+    color: #7B294B;
+    font-family: Georgia, serif;
+    font-size: 22px;
+    margin-bottom: 20px;
+    border-bottom: 2px solid #E8A8C0;
+    padding-bottom: 10px;
+}
+.galeria {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+.foto {
+    background-color: white;
+    padding: 10px 10px 18px;
+    border-radius: 8px;
+    box-shadow: 0 5px 15px rgba(84, 33, 59, 0.15);
+    transition: transform 0.3s ease;
+}
+.foto img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+    border-radius: 5px;
+    display: block;
+}
+.foto:hover {
+    transform: translateY(-6px);
+}
+
+/* PANTALLA DE BIENVENIDA */
+.pantalla-carta {
+    position: fixed;
+    inset: 0;
+    z-index: 1000;
+    min-height: 100vh;
+    padding: 30px 20px;
+    box-sizing: border-box;
+
+    background: linear-gradient(
+        135deg,
+        #FCE4EC,
+        #F8BBD0,
+        #FCE4EC
+    );
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    overflow-y: auto;
+}
+
+.pantalla-carta h1 {
+    color: #7B294B;
+    font-family: Georgia, serif;
+    font-size: 38px;
+    margin-bottom: 35px;
+}
+.sobre {
+    position: relative;
+    width: 230px;
+    height: 150px;
+    background-color: #C46A91;
+    border-radius: 8px;
+    margin-bottom: 25px;
+}
+
+.cuerpo-sobre {
+    position: absolute;
+    inset: 0;
+    background-color: #C46A91;
+    border-radius: 8px;
+}
+
+.tapa-sobre {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 0;
+    height: 0;
+    border-left: 115px solid transparent;
+    border-right: 115px solid transparent;
+    border-top: 85px solid #A94D78;
+}
+.corazon {
+    position: absolute;
+    top: 65px;
+    left: 50%;
+    transform: translateX(-50%);
+    color: white;
+    font-size: 35px;
+}
+.pantalla-carta button {
+    background-color: #7B294B;
+    color: white;
+    border: none;
+    padding: 14px 25px;
+    border-radius: 25px;
+    font-size: 15px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: transform 0.2s ease;
+}
+.pantalla-carta button:active {
+    transform: scale(0.95);
+}
+
+.pantalla-clave {
+    width: 100%;
+    max-width: 350px;
+    margin-top: 25px;
+    padding: 25px;
+    box-sizing: border-box;
+    background-color: #FFF0F5;
+    border-radius: 20px;
+    box-shadow: 0 8px 25px rgba(84, 33, 59, 0.15);
+}
+.pantalla-clave h2 {
+    color: #7B294B;
+    font-family: Georgia, serif;
+    font-size: 25px;
+}
+.pantalla-clave p {
+    color: #7B294B;
+    font-size: 15px;
+}
+.pantalla-clave input {
+    width: 100%;
+    box-sizing: border-box;
+    padding: 13px;
+    margin: 15px 0;
+    border: 2px solid #E8A8C0;
+    border-radius: 12px;
+    background-color: white;
+    color: #7B294B;
+    font-size: 20px;
+    text-align: center;
+    letter-spacing: 6px;
+    outline: none;
+}
+.pantalla-clave input:focus {
+    border-color: #7B294B;
+}
+.pista {
+    font-style: italic;
+}
+
+#mensajeError {
+    color: #B4234D;
+    font-weight: bold;
+    margin-bottom: 0;
+}
+.contenido-carta {
+    width: 90%;
+    max-width: 650px;
+    max-height: 75vh;
+    overflow-y: auto;
+
+    padding: 40px;
+    box-sizing: border-box;
+
+    background-color: #FFF9F5;
+    border: 1px solid #E8C6D1;
+    border-radius: 12px;
+
+    box-shadow: 0 10px 30px rgba(84, 33, 59, 0.18);
+
+    margin-top: 25px;
+    text-align: left;
+}
+.contenido-carta h2 {
+    color: #7B294B;
+    font-family: Georgia, serif;
+    font-size: 28px;
+    text-align: center;
+    margin-bottom: 30px;
+}
+.contenido-carta p {
+    color: #49333D;
+    font-family: Georgia, serif;
+    font-size: 17px;
+    line-height: 1.9;
+    text-align: justify;
+    margin-bottom: 20px;
+}
+.contenido-carta h3 {
+    color: #B85D83;
+    font-size: 32px;
+    text-align: center;
+    margin: 30px 0;
+}
+
+/* CORAZONES FLOTANTES */
+
+.corazones-flotantes {
+    position: absolute;
+    inset: 0;
+    overflow: hidden;
+    pointer-events: none;
+    z-index: 0;
+}
+
+.corazones-flotantes span {
+    position: absolute;
+    bottom: -50px;
+    color: #FFD6E7;
+    font-size: 25px;
+    opacity: 0;
+    animation: flotar-corazon 9s linear infinite;
+}
+
+/* POSICIÓN Y TAMAÑO DE CADA CORAZÓN */
+
+.corazones-flotantes span:nth-child(1) {
+    left: 10%;
+    font-size: 40px;
+    animation-delay: 0s;
+}
+
+.corazones-flotantes span:nth-child(2) {
+    left: 23%;
+    font-size: 45px;
+    animation-delay: 2s;
+}
+
+.corazones-flotantes span:nth-child(3) {
+    left: 38%;
+    font-size: 45px;
+    animation-delay: 4s;
+}
+
+.corazones-flotantes span:nth-child(4) {
+    left: 52%;
+    font-size: 40px;
+    animation-delay: 1s;
+}
+
+.corazones-flotantes span:nth-child(5) {
+    left: 67%;
+    font-size: 42px;
+    animation-delay: 3s;
+}
+
+.corazones-flotantes span:nth-child(6) {
+    left: 78%;
+    font-size: 40px;
+    animation-delay: 5s;
+}
+
+.corazones-flotantes span:nth-child(7) {
+    left: 88%;
+    font-size: 40px;
+    animation-delay: 2.5s;
+}
+
+.corazones-flotantes span:nth-child(8) {
+    left: 95%;
+    font-size: 42px;
+    animation-delay: 4.5s;
+}
+
+/* ANIMACIÓN DE LOS CORAZONES */
+
+@keyframes flotar-corazon {
+    0% {
+        transform: translateY(0) rotate(0deg);
+        opacity: 0;
+    }
+
+    15% {
+        opacity: 0.8;
+    }
+
+    50% {
+        transform: translateY(-300px) translateX(25px) rotate(20deg);
+        opacity: 0.7;
+    }
+
+    85% {
+        opacity: 0.5;
+    }
+
+    100% {
+        transform: translateY(-650px) translateX(-20px) rotate(-20deg);
+        opacity: 0;
+    }
+}
+
+/* MANTENER EL CONTENIDO SOBRE LOS CORAZONES */
+
+.contador h2,
+.contador .fecha-aniversario,
+.contador .tiempo {
+    position: relative;
+    z-index: 1;
+}
+
+/* SPIDER-MAN */
+.spiderman-container {
+    position: fixed;
+    top: 0;
+    left: 80px;
+    z-index: 1000;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+    /* MANTENER OCULTO AL INICIO */
+    opacity: 0;
+    visibility: hidden;
+
+    /* TRANSICIÓN AL APARECER */
+    transition: opacity 0.8s ease, visibility 0.8s ease;
+}
+
+/* MOSTRAR DESPUÉS DE CONTINUAR */
+.spiderman-container.spiderman-visible {
+    opacity: 1;
+    visibility: visible;
+}
+
+.spiderman-container img {
+    width: 130px;
+    height: auto;
+    display: block;
+}
+
+.burbuja-spiderman {
+    background: white;
+    color: #C2185B;
+    padding: 12px 18px;
+    border-radius: 20px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+    font-weight: bold;
+    margin-top: 10px;
+}
+
+/* SECCION I LOVE YOU */
+.amor-3d {
+    position: relative;
+    width: 100%;
+    min-height: 480px;
+    padding: 45px 20px;
+    box-sizing: border-box;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 35px;
+}
+
+/* CONTENEDOR DEL TEXTO */
+.texto-amor {
+    position: relative;
+    z-index: 2;
+}
+
+/* TEXTO PRINCIPAL */
+.amor-3d h2 {
+    margin: 0;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+    font-family: Georgia, serif;
+    font-size: 200px;
+    font-weight: 900;
+    line-height: 0.95;
+    letter-spacing: 5px;
+
+    color: #FF8FBC;
+
+    -webkit-text-stroke: 2px #E94F91;
+
+    text-shadow:
+        1px 1px 0 #F45A9A,
+        2px 2px 0 #E94F91,
+        3px 3px 0 #D83D7D,
+        4px 4px 0 #C52D6D,
+        5px 5px 0 #B32264,
+        6px 6px 0 #A91F5B,
+        8px 8px 0 #851747,
+        12px 15px 18px rgba(120, 20, 65, 0.35),
+        0 0 25px rgba(255, 105, 180, 0.6);
+
+    animation: brillo-amor 2.5s ease-in-out infinite alternate;
+}
+
+/* SEPARACION ENTRE LAS DOS LINEAS */
+.amor-3d h2 span {
+    display: block;
+}
+
+/* BRILLO */
+@keyframes brillo-amor {
+    from {
+        filter: brightness(1);
+    }
+
+    to {
+        filter: brightness(1.35);
+    }
+}
+
+/* CHIBI */
+.chibi-baile {
+    position: relative;
+    z-index: 2;
+    width: 250px;
+    height: 250px;
+    object-fit: contain;
+}
+
+/* PARTICULAS MAGICAS */
+.particulas-amor {
+    position: absolute;
+    inset: 0;
+    overflow: hidden;
+    pointer-events: none;
+    z-index: 1;
+}
+
+.particulas-amor span {
+    position: absolute;
+    bottom: -40px;
+
+    color: #FF69B4;
+    font-size: 30px;
+
+    opacity: 0;
+
+    text-shadow:
+        0 0 8px #FF69B4,
+        0 0 18px #FFFFFF,
+        0 0 28px #FFB6D9;
+
+    animation: magia-flotante 7s linear infinite;
+}
+
+/* POSICION DE CADA PARTICULA */
+.particulas-amor span:nth-child(1) {
+    left: 5%;
+    animation-delay: 0s;
+}
+
+.particulas-amor span:nth-child(2) {
+    left: 15%;
+    font-size: 22px;
+    animation-delay: 2s;
+}
+
+.particulas-amor span:nth-child(3) {
+    left: 25%;
+    font-size: 35px;
+    animation-delay: 4s;
+}
+
+.particulas-amor span:nth-child(4) {
+    left: 35%;
+    animation-delay: 1s;
+}
+
+.particulas-amor span:nth-child(5) {
+    left: 45%;
+    font-size: 25px;
+    animation-delay: 3s;
+}
+
+.particulas-amor span:nth-child(6) {
+    left: 55%;
+    font-size: 38px;
+    animation-delay: 5s;
+}
+
+.particulas-amor span:nth-child(7) {
+    left: 65%;
+    animation-delay: 1.5s;
+}
+
+.particulas-amor span:nth-child(8) {
+    left: 75%;
+    font-size: 28px;
+    animation-delay: 3.5s;
+}
+
+.particulas-amor span:nth-child(9) {
+    left: 85%;
+    animation-delay: 2.5s;
+}
+
+.particulas-amor span:nth-child(10) {
+    left: 95%;
+    font-size: 35px;
+    animation-delay: 4.5s;
+}
+
+.particulas-amor span:nth-child(11) {
+    left: 40%;
+    animation-delay: 5.5s;
+}
+
+.particulas-amor span:nth-child(12) {
+    left: 90%;
+    animation-delay: 6s;
+}
+
+/* ANIMACION DE PARTICULAS */
+@keyframes magia-flotante {
+    0% {
+        transform: translateY(0) rotate(0deg) scale(0.4);
+        opacity: 0;
+    }
+
+    20% {
+        opacity: 1;
+    }
+
+    50% {
+        transform: translateY(-220px) rotate(90deg) scale(1);
+        opacity: 0.9;
+    }
+
+    80% {
+        opacity: 0.7;
+    }
+
+    100% {
+        transform: translateY(-550px) rotate(180deg) scale(0.5);
+        opacity: 0;
+    }
+}
+
+/* ==========================================
+   SUGAR EASTER EGGS
+========================================== */
+
+/* CONTENEDOR PRINCIPAL */
+.album-easter {
+    width: 90%;
+    max-width: 1250px;
+    margin: 60px auto;
+    padding: 30px;
+    box-sizing: border-box;
+}
+
+/* TITULO PRINCIPAL */
+.titulo-easter {
+    text-align: center;
+    margin-bottom: 55px;
+}
+
+.titulo-easter h2 {
+    color: #C34D83;
+    font-size: 48px;
+    font-family: Georgia, serif;
+    letter-spacing: 3px;
+    text-shadow: 2px 3px 5px rgba(180, 70, 120, 0.2);
+}
+
+.titulo-easter p {
+    color: #92516F;
+    font-size: 19px;
+    letter-spacing: 1px;
+}
+
+/* PROGRESO DE DESCUBRIMIENTOS */
+.progreso-easter {
+    width: 65%;
+    margin: 0 auto 60px;
+    padding: 25px;
+    text-align: center;
+    background: rgba(255, 240, 247, 0.75);
+    border: 1px solid rgba(217, 108, 157, 0.35);
+    border-radius: 20px;
+    box-shadow: 0 5px 18px rgba(150, 70, 110, 0.12);
+}
+
+.progreso-easter h3 {
+    color: #B84E80;
+    font-size: 22px;
+    letter-spacing: 3px;
+}
+
+.contador-easter {
+    color: #D96C9D;
+    font-size: 45px;
+    font-weight: bold;
+    margin: 10px 0;
+}
+
+.progreso-easter p {
+    color: #92516F;
+    font-size: 15px;
+}
+
+/* BARRA DE PROGRESO */
+.barra-easter {
+    width: 100%;
+    height: 13px;
+    background: #F2D4E2;
+    border-radius: 20px;
+    overflow: hidden;
+    margin-top: 20px;
+}
+
+#progresoEaster {
+    width: 0%;
+    height: 100%;
+    background: linear-gradient(90deg, #F4A6C1, #D96C9D);
+    border-radius: 20px;
+    transition: width 0.6s ease;
+}
+
+/* COLECCION DE SECRETOS */
+.coleccion-easter {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 30px;
+}
+
+/* TARJETAS */
+.tarjeta-easter {
+    min-height: 230px;
+    padding: 25px 15px;
+    box-sizing: border-box;
+    background: linear-gradient(145deg, #FFF5F9, #F9DCE9);
+    border: 1px solid rgba(217, 108, 157, 0.35);
+    border-radius: 22px;
+    text-align: center;
+    box-shadow: 0 6px 15px rgba(150, 70, 110, 0.12);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.tarjeta-easter:hover {
+    transform: translateY(-7px);
+    box-shadow: 0 12px 25px rgba(150, 70, 110, 0.2);
+}
+
+/* ICONO DE CADA SECRETO */
+.imagen-easter {
+    width: 85px;
+    height: 85px;
+    margin: 0 auto 15px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: #EEC1D5;
+    border: 2px solid #DFA0BC;
+    border-radius: 18px;
+    color: #A84D79;
+    font-size: 45px;
+    font-weight: bold;
+}
+
+/* NOMBRE DEL SECRETO */
+.tarjeta-easter h3 {
+    color: #B84E80;
+    font-size: 17px;
+    letter-spacing: 2px;
+}
+
+.tarjeta-easter p {
+    color: #96647B;
+    font-size: 13px;
+}
+
+/* SECRETOS BLOQUEADOS */
+.tarjeta-easter.bloqueado {
+    opacity: 0.75;
+    filter: saturate(0.65);
+}
+
+/* MENSAJE FINAL */
+.mensaje-final-easter {
+    margin: 60px auto 20px;
+    padding: 35px;
+    max-width: 750px;
+    text-align: center;
+    background: linear-gradient(135deg, #FFE6F0, #F5BBD2);
+    border: 2px solid #E7A0BD;
+    border-radius: 25px;
+    box-shadow: 0 8px 25px rgba(150, 70, 110, 0.15);
+}
+
+.mensaje-final-easter h2 {
+    color: #B83F79;
+    font-size: 30px;
+}
+
+.mensaje-final-easter p {
+    color: #874765;
+    font-size: 17px;
+    line-height: 1.7;
+}
+
+/* OCULTAR ELEMENTOS */
+[hidden] {
+    display: none !important;
+}
+
+/* ==========================================
+   EASTER EGG 01 - NOTITA SECRETA
+========================================== */
+
+.amor-3d {
+    position: relative;
+}
+
+/* CUADRITO ESCONDIDO */
+.easter-01 {
+    position: absolute;
+    left: 50%;
+    bottom: 18px;
+    z-index: 20;
+}
+
+.boton-secreto-01 {
+    width: 25px;
+    height: 25px;
+    padding: 0;
+    border: 1px solid #E9A5C3;
+    border-radius: 5px;
+    background: rgba(255, 220, 235, 0.85);
+    color: #C34D83;
+    font-size: 17px;
+    cursor: pointer;
+    opacity: 0.75;
+    transition: transform 0.3s ease, opacity 0.3s ease;
+}
+
+.boton-secreto-01:hover {
+    transform: scale(1.2);
+    opacity: 1;
+}
+
+/* NOTA A PANTALLA COMPLETA */
+.nota-secreta-01 {
+    position: fixed;
+    inset: 0;
+    z-index: 9999;
+
+    width: 100%;
+    height: 100%;
+    box-sizing: border-box;
+
+    padding: 30px;
+    background: rgba(255, 240, 247, 0.98);
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+
+    overflow-y: auto;
+    border-radius: 0;
+    text-align: center;
+}
+
+/* IMAGEN DE LA NOTA */
+.nota-secreta-01 img {
+    display: block;
+    width: 100%;
+    max-width: 1000px;
+    max-height: 78vh;
+    object-fit: contain;
+    border-radius: 12px;
+}
+
+/* BOTÓN CERRAR */
+#cerrarNota01 {
+    padding: 13px 40px;
+    border: none;
+    border-radius: 25px;
+    background: #D96C9D;
+    color: white;
+    font-size: 16px;
+    font-weight: bold;
+    letter-spacing: 2px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+#cerrarNota01:hover {
+    background: #B84E80;
+    transform: scale(1.05);
+}
+
+/* TARJETA DESBLOQUEADA INTERACTIVA */
+.tarjeta-easter:not(.bloqueado) {
+    cursor: pointer;
+}
+
+.tarjeta-easter:not(.bloqueado):hover {
+    transform: translateY(-7px) scale(1.02);
+}
+
+/* ==========================================
+   EASTER EGG 08 - COFRE SECRETO
+========================================== */
+
+.easter-cofre-08 {
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    transform: translate(-50%, -50%);
+    margin-left: -380px;
+    z-index: 20;
+}
+
+.easter-cofre-08 button {
+    background: transparent;
+    border: none;
+    padding: 0;
+    cursor: pointer;
+    transition: transform 0.4s ease;
+}
+
+.easter-cofre-08 button:hover {
+    transform: scale(1.12) rotate(-5deg);
+}
+
+.easter-cofre-08 img {
+    display: block;
+    width: 85px;
+    height: 85px;
+    object-fit: contain;
+    filter: drop-shadow(0 0 8px rgba(255, 170, 215, 0.5));
+}
+
+/* ==========================================
+   VENTANA DE CONTRASEÑA
+========================================== */
+
+.modal-clave-08 {
+    position: fixed;
+    inset: 0;
+    z-index: 10000;
+    background: rgba(20, 8, 25, 0.85);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+.contenido-clave-08 {
+    width: 100%;
+    max-width: 420px;
+    padding: 35px;
+    border-radius: 25px;
+    background: linear-gradient(145deg, #fff0f7, #f9d8eb);
+    box-shadow: 0 0 35px rgba(255, 150, 210, 0.35);
+    text-align: center;
+    color: #813c68;
+    animation: aparecerClave08 0.5s ease;
+}
+
+.contenido-clave-08 h2 {
+    margin-bottom: 15px;
+    font-size: 26px;
+}
+
+.contenido-clave-08 p {
+    margin-bottom: 20px;
+}
+
+.contenido-clave-08 input {
+    width: 100%;
+    box-sizing: border-box;
+    padding: 14px;
+    border: 2px solid #e8a8cc;
+    border-radius: 12px;
+    outline: none;
+    font-size: 16px;
+    text-align: center;
+    margin-bottom: 15px;
+}
+
+.contenido-clave-08 form button {
+    padding: 12px 20px;
+    margin: 5px;
+    border: none;
+    border-radius: 20px;
+    background: #d96ba5;
+    color: white;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.contenido-clave-08 form button:hover {
+    background: #b94c87;
+}
+
+.error-clave-08 {
+    color: #c6285b;
+    font-size: 14px;
+    min-height: 18px;
+}
+
+@keyframes aparecerClave08 {
+    from {
+        opacity: 0;
+        transform: scale(0.8);
+    }
+    to {
+        opacity: 1;
+        transform: scale(1);
+    }
+}
+
+/* ==========================================
+   UNIVERSO DE PARTÍCULAS
+========================================== */
+
+.universo-08 {
+    position: fixed;
+    inset: 0;
+    z-index: 20000;
+    background:
+        radial-gradient(ellipse at center, #21132f 0%, #090611 75%);
+    overflow: hidden;
+}
+
+.universo-08 canvas {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+}
+
+.cerrar-universo-08 {
+    position: absolute;
+    top: 25px;
+    right: 30px;
+    z-index: 2;
+    padding: 12px 22px;
+    border: 1px solid rgba(255, 190, 230, 0.6);
+    border-radius: 30px;
+    background: rgba(255, 255, 255, 0.08);
+    color: #ffd8ed;
+    font-size: 14px;
+    cursor: pointer;
+    backdrop-filter: blur(8px);
+    transition: background 0.3s, transform 0.3s;
+}
+
+.cerrar-universo-08:hover {
+    background: rgba(255, 150, 210, 0.25);
+    transform: scale(1.05);
+}
+
+
+/* EASTER EGG 09 - PALABRA SECRETA */
+
+.palabra-secreta-09 {
+    color: #ff4fa3;
+    font-weight: bold;
+    cursor: pointer;
+    text-shadow: 0 0 8px rgba(255, 79, 163, 0.5);
+    transition: all 0.3s ease;
+}
+
+.palabra-secreta-09:hover {
+    color: #ff91c8;
+    text-shadow: 0 0 15px #ff4fa3;
+    transform: scale(1.1);
+}
+
+/* =====================================
+   EASTER EGG 09 - PREGUNTA
+===================================== */
+
+.modal-pregunta-09 {
+    position: fixed;
+    inset: 0;
+    z-index: 99999;
+    background: rgba(12, 5, 20, 0.88);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+.contenido-pregunta-09 {
+    background: linear-gradient(145deg, #fff5fa, #fce1ef);
+    width: 100%;
+    max-width: 480px;
+    padding: 35px 25px;
+    border-radius: 25px;
+    text-align: center;
+    box-shadow: 0 0 35px rgba(255, 105, 180, 0.3);
+    box-sizing: border-box;
+}
+
+.contenido-pregunta-09 h2 {
+    color: #d94c91;
+    margin-bottom: 20px;
+}
+
+.pregunta-texto-09 {
+    color: #713b59;
+    font-size: 19px;
+    font-weight: bold;
+}
+
+.pista-09 {
+    background: rgba(255, 255, 255, 0.75);
+    border-radius: 15px;
+    padding: 18px;
+    margin: 22px 0;
+    color: #713b59;
+}
+
+.pista-09 span {
+    display: block;
+    color: #d94c91;
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 3px;
+    margin-bottom: 10px;
+}
+
+.pista-09 strong {
+    display: block;
+    color: #bd397c;
+    margin-top: 12px;
+}
+
+.instruccion-09 {
+    color: #713b59;
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 1px;
+    margin-bottom: 18px;
+}
+
+.rayitas-09 {
+    display: flex;
+    justify-content: center;
+    gap: 5px;
+    margin-bottom: 8px;
+}
+
+.rayitas-09 span {
+    width: 17px;
+    height: 22px;
+    border-bottom: 2px solid #d94c91;
+}
+
+.contador-letras-09 {
+    color: #9b6b83;
+    font-size: 12px;
+    margin-bottom: 20px;
+}
+
+#formularioPregunta09 input {
+    width: 100%;
+    box-sizing: border-box;
+    padding: 13px;
+    border: 2px solid #edb1d0;
+    border-radius: 12px;
+    outline: none;
+    text-align: center;
+    font-size: 16px;
+    margin-bottom: 12px;
+}
+
+#formularioPregunta09 input:focus {
+    border-color: #d94c91;
+}
+
+#formularioPregunta09 button {
+    padding: 12px 20px;
+    border: none;
+    border-radius: 20px;
+    background: #d94c91;
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+    margin: 5px;
+}
+
+#formularioPregunta09 button:hover {
+    background: #b83276;
+}
+
+#errorPregunta09 {
+    color: #d12b57;
+    font-size: 13px;
+    min-height: 18px;
+}
+
+
+/* =====================================
+   EASTER EGG 09 - SORPRESA
+===================================== */
+
+.sorpresa-09 {
+    position: fixed;
+    inset: 0;
+    z-index: 100000;
+    background: radial-gradient(circle, #29152f, #090611 75%);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 60px 20px 25px;
+    box-sizing: border-box;
+    overflow-y: auto;
+}
+
+.contenido-sorpresa-09 {
+    width: 100%;
+    max-width: 650px;
+    text-align: center;
+}
+
+.imagen-sorpresa-09 {
+    display: block;
+    max-width: 100%;
+    max-height: 330px;
+    object-fit: contain;
+    margin: 0 auto 35px;
+    border-radius: 18px;
+    box-shadow: 0 0 30px rgba(255, 160, 210, 0.2);
+}
+
+.texto-progresivo-09 {
+    min-height: 55px;
+    color: #ffe5f2;
+    font-size: 23px;
+    font-weight: bold;
+    text-shadow: 0 0 12px rgba(255, 150, 210, 0.6);
+    line-height: 1.6;
+}
+
+.cerrar-sorpresa-09 {
+    position: absolute;
+    top: 20px;
+    right: 20px;
+    padding: 11px 20px;
+    border: 1px solid #f3b5d4;
+    border-radius: 20px;
+    background: transparent;
+    color: white;
+    cursor: pointer;
+}
+
+
+/* =================================
+   APARTADO DE ERROR - EASTER EGG 04
+================================= */
+
+.pagina-error {
+    margin: 0;
+    min-height: 100vh;
+    background: #ffffff;
+    font-family: Arial, Helvetica, sans-serif;
+    color: #333333;
+}
+
+.contenedor-error {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 30px;
+    box-sizing: border-box;
+}
+
+.contenedor-error h1 {
+    font-size: 110px;
+    color: #333333;
+    margin: 0;
+    font-weight: 700;
+}
+
+.contenedor-error h2 {
+    font-size: 25px;
+    margin: 5px 0 20px;
+    color: #444444;
+}
+
+.contenedor-error p {
+    max-width: 550px;
+    font-size: 15px;
+    line-height: 1.7;
+    color: #777777;
+}
+
+.mensaje-oculto {
+    margin-top: 20px;
+    font-size: 11px !important;
+    letter-spacing: 3px;
+    color: #ffffff !important;
+}
+
+.icono-error {
+    width: 85px;
+    height: 85px;
+    object-fit: contain;
+    cursor: pointer;
+    margin: 15px 0 25px;
+    transition: transform 0.3s ease;
+}
+
+.icono-error:hover {
+    transform: scale(1.12);
+}
+
+.boton-regresar-error {
+    display: inline-block;
+    padding: 13px 28px;
+    background: #333333;
+    color: #ffffff;
+    text-decoration: none;
+    font-size: 12px;
+    letter-spacing: 1.5px;
+    border-radius: 4px;
+    transition: background 0.3s ease;
+}
+
+.boton-regresar-error:hover {
+    background: #555555;
+}
+
+.codigo-error {
+    margin-top: 35px;
+    font-size: 11px !important;
+    letter-spacing: 2px;
+}
+
+/* =========================================
+   EASTER EGG 04 - VENTANA DE CONTRASEÑA
+========================================= */
+
+.modal-clave04 {
+    position: fixed;
+    inset: 0;
+    z-index: 9999;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: rgba(0, 0, 0, 0.65);
+}
+
+.contenido-clave04 {
+    position: relative;
+    width: 350px;
+    max-width: 90%;
+    padding: 35px;
+    background: #ffffff;
+    border-radius: 12px;
+    text-align: center;
+    box-sizing: border-box;
+    box-shadow: 0 10px 35px rgba(0, 0, 0, 0.2);
+}
+
+.contenido-clave04 h2 {
+    color: #333333;
+    font-size: 22px;
+}
+
+.contenido-clave04 p {
+    color: #666666;
+}
+
+.cerrar-clave04 {
+    position: absolute;
+    top: 10px;
+    right: 15px;
+    border: none;
+    background: none;
+    font-size: 27px;
+    cursor: pointer;
+    color: #555555;
+}
+
+#respuestaClave04 {
+    width: 100%;
+    padding: 12px;
+    margin: 15px 0;
+    border: 1px solid #cccccc;
+    border-radius: 5px;
+    box-sizing: border-box;
+    text-align: center;
+    font-size: 16px;
+}
+
+.pista-clave04 {
+    font-size: 12px;
+    font-style: italic;
+}
+
+#errorClave04 {
+    color: #d63333;
+    font-size: 13px;
+}
+
+#formularioClave04 button {
+    padding: 12px 25px;
+    border: none;
+    border-radius: 5px;
+    background: #333333;
+    color: white;
+    cursor: pointer;
+    letter-spacing: 1px;
+}
+
+
+/* =========================================
+   EASTER EGG 04 - CARTA
+========================================= */
+
+.sorpresa-easter04 {
+    position: fixed;
+    inset: 0;
+    z-index: 10000;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: #000000;
+    padding: 25px;
+    box-sizing: border-box;
+}
+
+.imagen-nota04 {
+    max-width: 100%;
+    max-height: 100%;
+    object-fit: contain;
+}
+
+.cerrar-sorpresa04 {
+    position: absolute;
+    top: 20px;
+    right: 25px;
+    z-index: 2;
+    width: 42px;
+    height: 42px;
+    border: none;
+    border-radius: 50%;
+    background: rgba(255, 255, 255, 0.85);
+    color: #333333;
+    font-size: 28px;
+    cursor: pointer;
+}
+
+/* =========================================
+   CUATRO ESCONDITES LILY SUGAR
+========================================= */
+
+.escondites-lily {
+    position: relative;
+    width: 100%;
+    height: 0;
+    z-index: 20;
+    pointer-events: none;
+}
+
+/* OBJETOS SECRETOS */
+
+.escondite-lily {
+    position: absolute;
+    pointer-events: auto;
+    border: none;
+    background: transparent;
+    padding: 5px;
+    cursor: pointer;
+    color: #e99bc2;
+    font-size: 25px;
+    opacity: 0.72;
+    transition: transform 0.4s ease, opacity 0.4s ease;
+    animation: flotarEscondite 4s ease-in-out infinite;
+}
+
+.escondite-lily:hover {
+    opacity: 1;
+    transform: scale(1.3);
+}
+
+/* 02 - CORAZÓN */
+.escondite-02 {
+    top: 95px;
+    left: 8%;
+    font-size: 27px;
+}
+
+/* 05 - CARTA DEBAJO DEL ENCABEZADO */
+.escondite-05 {
+    top: -13px;
+    left: 75%;
+    font-size: 24px;
+    z-index: 30;
+}
+
+/* 07 - ESTRELLA */
+.escondite-07 {
+    top: 650px;
+    right: 8%;
+    font-size: 26px;
+    animation-delay: 1s;
+}
+
+/* 09 - MARIPOSA */
+.escondite-09 {
+    top: 1450px;
+    left: 80%;
+    font-size: 27px;
+    animation-delay: 2s;
+}
+
+/* DECORACIONES NORMALES */
+
+.adorno-lily {
+    position: absolute;
+    pointer-events: none;
+    user-select: none;
+    color: #e9a6c8;
+    opacity: 0.65;
+}
+
+.adorno-1 {
+    top: 230px;
+    right: 12%;
+    font-size: 23px;
+}
+
+.adorno-2 {
+    top: 420px;
+    left: 18%;
+    font-size: 22px;
+}
+
+.adorno-3 {
+    top: 850px;
+    left: 9%;
+    font-size: 20px;
+}
+
+.adorno-4 {
+    top: 1050px;
+    right: 20%;
+    font-size: 24px;
+}
+
+.adorno-5 {
+    top: 550px;
+    left: 48%;
+    font-size: 25px;
+    animation: volarMariposa 7s ease-in-out infinite;
+}
+
+.adorno-6 {
+    top: 1250px;
+    left: 20%;
+    font-size: 23px;
+}
+
+.adorno-7 {
+    top: 1550px;
+    right: 12%;
+    font-size: 24px;
+    animation: flotarEscondite 5s ease-in-out infinite;
+}
+
+.adorno-8 {
+    top: 1750px;
+    left: 12%;
+    font-size: 22px;
+}
+
+/* ANIMACIONES */
+
+@keyframes flotarEscondite {
+    0%, 100% {
+        translate: 0 0;
+    }
+    50% {
+        translate: 0 -9px;
+    }
+}
+
+@keyframes volarMariposa {
+    0%, 100% {
+        transform: translate(0, 0) rotate(-8deg);
+    }
+    50% {
+        transform: translate(-20px, -15px) rotate(10deg);
+    }
+}
+
+/* =========================================
+   CORAZONES FLOTANTES LILY SUGAR
+========================================= */
+
+.corazon-extra {
+    color: #ed91bc;
+    pointer-events: none;
+    user-select: none;
+    opacity: 0.7;
+    animation: corazonesFlotantes 4s ease-in-out infinite;
+}
+
+/* MUCHOS CORAZONES ALREDEDOR DEL ESCONDITE 02 */
+
+.corazon-9 {
+    top: 65px;
+    left: 5%;
+    font-size: 19px;
+}
+
+.corazon-10 {
+    top: 125px;
+    left: 12%;
+    font-size: 25px;
+    animation-delay: 1s;
+}
+
+.corazon-11 {
+    top: 45px;
+    left: 15%;
+    font-size: 16px;
+    animation-delay: 2s;
+}
+
+.corazon-12 {
+    top: 155px;
+    left: 4%;
+    font-size: 21px;
+    animation-delay: 0.5s;
+}
+
+.corazon-13 {
+    top: 85px;
+    left: 20%;
+    font-size: 22px;
+    animation-delay: 1.5s;
+}
+
+.corazon-14 {
+    top: 190px;
+    left: 17%;
+    font-size: 17px;
+    animation-delay: 2.5s;
+}
+
+/* CORAZONES DISTRIBUIDOS POR LA PÁGINA */
+
+.corazon-15 {
+    top: 350px;
+    right: 12%;
+    font-size: 24px;
+    animation-delay: 1s;
+}
+
+.corazon-16 {
+    top: 520px;
+    left: 28%;
+    font-size: 18px;
+    animation-delay: 2s;
+}
+
+.corazon-17 {
+    top: 850px;
+    right: 25%;
+    font-size: 23px;
+    animation-delay: 0.8s;
+}
+
+.corazon-18 {
+    top: 1100px;
+    left: 10%;
+    font-size: 20px;
+    animation-delay: 1.8s;
+}
+
+.corazon-19 {
+    top: 1400px;
+    right: 8%;
+    font-size: 26px;
+    animation-delay: 2.2s;
+}
+
+.corazon-20 {
+    top: 1650px;
+    left: 35%;
+    font-size: 18px;
+    animation-delay: 1.2s;
+}
+
+/* ANIMACIÓN DE LOS CORAZONES */
+
+@keyframes corazonesFlotantes {
+    0%, 100% {
+        transform: translateY(0) rotate(-8deg) scale(1);
+        opacity: 0.45;
+    }
+
+    50% {
+        transform: translateY(-16px) rotate(8deg) scale(1.2);
+        opacity: 0.95;
+    }
+}
+
+/* =========================================
+   MARIPOSAS DE SEÑUELO
+========================================= */
+
+.mariposa-extra {
+    color: #f8d9e9;
+    opacity: 0.48;
+    font-size: 23px;
+    pointer-events: none;
+    user-select: none;
+    filter: opacity(0.65);
+    animation: mariposasSuaves 7s ease-in-out infinite;
+}
+
+/* DISTRIBUCIÓN */
+
+.mariposa-1 {
+    top: 280px;
+    left: 25%;
+    animation-delay: 1s;
+}
+
+.mariposa-2 {
+    top: 480px;
+    right: 15%;
+    font-size: 19px;
+    animation-delay: 2s;
+}
+
+.mariposa-3 {
+    top: 680px;
+    left: 8%;
+    animation-delay: 0.5s;
+}
+
+.mariposa-4 {
+    top: 900px;
+    right: 32%;
+    font-size: 27px;
+    animation-delay: 3s;
+}
+
+.mariposa-5 {
+    top: 1100px;
+    left: 35%;
+    animation-delay: 1.5s;
+}
+
+.mariposa-6 {
+    top: 1300px;
+    right: 9%;
+    font-size: 20px;
+    animation-delay: 2.5s;
+}
+
+.mariposa-7 {
+    top: 1500px;
+    left: 15%;
+    animation-delay: 1s;
+}
+
+.mariposa-8 {
+    top: 1700px;
+    right: 28%;
+    font-size: 26px;
+    animation-delay: 3.5s;
+}
+
+.mariposa-9 {
+    top: 1950px;
+    left: 45%;
+    animation-delay: 2s;
+}
+
+.mariposa-10 {
+    top: 2150px;
+    right: 12%;
+    animation-delay: 0.8s;
+}
+
+/* MOVIMIENTO DE MARIPOSAS */
+
+@keyframes mariposasSuaves {
+    0%, 100% {
+        transform: translate(0, 0) rotate(-8deg);
+        opacity: 0.35;
+    }
+
+    25% {
+        transform: translate(12px, -12px) rotate(8deg);
+    }
+
+    50% {
+        transform: translate(-8px, -22px) rotate(-5deg);
+        opacity: 0.65;
+    }
+
+    75% {
+        transform: translate(10px, -10px) rotate(10deg);
+    }
+}
+
+/* =========================================
+   MENSAJE PNG ESPECIAL
+========================================= */
+
+.mensaje-png-lily {
+    position: fixed;
+    right: 35px;
+    bottom: 25px;
+    z-index: 1000;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+}
+
+.mensaje-png-lily img {
+    width: 150px;
+    height: auto;
+    object-fit: contain;
+}
+
+/* NUBE DE DIÁLOGO */
+.burbuja-png-lily {
+    position: relative;
+    max-width: 230px;
+    padding: 15px 20px;
+    background: #ffffff;
+    color: #d45b91;
+    border: 2px solid #f3b5d0;
+    border-radius: 22px;
+    box-shadow: 0 4px 15px rgba(214, 105, 157, 0.20);
+    font-size: 14px;
+    font-weight: bold;
+    text-align: center;
+    line-height: 1.5;
+}
+
+/* PUNTA DE LA NUBE */
+.burbuja-png-lily::after {
+    content: "";
+    position: absolute;
+    bottom: -12px;
+    left: 50%;
+    transform: translateX(-50%) rotate(45deg);
+    width: 20px;
+    height: 20px;
+    background: #ffffff;
+    border-right: 2px solid #f3b5d0;
+    border-bottom: 2px solid #f3b5d0;
+}
+/* =========================================
+   EASTER EGG 02 - JARDÍN MÁGICO DE LIRIOS
+========================================= */
+
+.ventana-lirios02 {
+    position: fixed;
+    inset: 0;
+    z-index: 99999;
+    display: none;
+    overflow: hidden;
+    background: #080414;
+}
+
+.ventana-lirios02.activo {
+    display: block;
+    animation: aparecerJardin02 1.5s ease forwards;
+}
+
+@keyframes aparecerJardin02 {
+    from { opacity: 0; }
+    to { opacity: 1; }
+}
+
+.cerrar-lirios02 {
+    position: absolute;
+    top: 20px;
+    right: 25px;
+    z-index: 100;
+    width: 45px;
+    height: 45px;
+    border: 1px solid rgba(255,255,255,.5);
+    border-radius: 50%;
+    background: rgba(255,255,255,.12);
+    color: white;
+    font-size: 32px;
+    cursor: pointer;
+    transition: .3s;
+}
+
+.cerrar-lirios02:hover {
+    background: rgba(255,255,255,.3);
+    transform: rotate(90deg);
+}
+
+.jardin-lirios02 {
+    position: relative;
+    width: 100%;
+    height: 100%;
+    overflow: hidden;
+    background:
+        radial-gradient(ellipse at 50% 100%, #54275f 0%, transparent 55%),
+        radial-gradient(ellipse at 50% 50%, #24133e 0%, #090516 75%);
+}
+
+.luz-jardin02 {
+    position: absolute;
+    inset: 0;
+    opacity: 0;
+    background: radial-gradient(ellipse at center, rgba(255,160,220,.35), transparent 65%);
+    animation: luzAparece02 5s ease 1s forwards;
+}
+
+@keyframes luzAparece02 {
+    to { opacity: 1; }
+}
+
+.corazon-jardin02 {
+    position: absolute;
+    z-index: 10;
+    top: 50%;
+    left: 50%;
+    color: #ffb8e3;
+    font-size: clamp(90px, 15vw, 170px);
+    transform: translate(-50%, -50%);
+    text-shadow: 0 0 25px #ff8bd2, 0 0 65px #ff5ab9;
+    animation: corazonAbre02 5s ease forwards;
+}
+
+@keyframes corazonAbre02 {
+    0% { opacity: 1; transform: translate(-50%, -50%) scale(.5); }
+    20% { transform: translate(-50%, -50%) scale(1.2); }
+    45% { transform: translate(-50%, -50%) scale(1); }
+    75% { opacity: 1; transform: translate(-50%, -50%) scale(2); }
+    100% { opacity: 0; transform: translate(-50%, -50%) scale(5); }
+}
+
+.flores-lirios02,
+.petalos-lirios02,
+.destellos-lirios02 {
+    position: absolute;
+    inset: 0;
+    pointer-events: none;
+}
+
+.lirio-flotante02 {
+    position: absolute;
+    bottom: -180px;
+    width: var(--tamano);
+    height: auto;
+    opacity: 0;
+    object-fit: contain;
+    filter: drop-shadow(0 0 14px rgba(255,180,230,.65));
+    animation:
+        crecerLirio02 4s ease var(--retraso) forwards,
+        balancearLirio02 5s ease-in-out var(--retraso) infinite alternate;
+}
+
+@keyframes crecerLirio02 {
+    0% {
+        opacity: 0;
+        transform: translateY(100px) scale(.1) rotate(var(--giro));
+    }
+    70% {
+        opacity: 1;
+        transform: translateY(-20px) scale(1.1) rotate(var(--giro));
+    }
+    100% {
+        opacity: 1;
+        transform: translateY(0) scale(1) rotate(var(--giro));
+    }
+}
+
+@keyframes balancearLirio02 {
+    from { margin-left: -12px; }
+    to { margin-left: 12px; }
+}
+
+.petalo02 {
+    position: absolute;
+    top: -40px;
+    width: var(--tamano);
+    height: var(--tamano);
+    border-radius: 100% 0 100% 0;
+    background: linear-gradient(135deg, #ffd9f0, #e77ab9);
+    opacity: .8;
+    filter: drop-shadow(0 0 5px rgba(255,180,230,.5));
+    animation: caerPetalo02 var(--duracion) linear var(--retraso) infinite;
+}
+
+@keyframes caerPetalo02 {
+    0% {
+        transform: translate3d(0, -40px, 0) rotate(0deg);
+        opacity: 0;
+    }
+    10% { opacity: .85; }
+    90% { opacity: .8; }
+    100% {
+        transform: translate3d(var(--desplazamiento), 110vh, 0) rotate(650deg);
+        opacity: 0;
+    }
+}
+
+.destello02 {
+    position: absolute;
+    width: 5px;
+    height: 5px;
+    border-radius: 50%;
+    background: #fff4fc;
+    box-shadow: 0 0 10px 4px rgba(255,190,230,.8);
+    animation: brillar02 var(--duracion) ease-in-out var(--retraso) infinite;
+}
+
+@keyframes brillar02 {
+    0%, 100% { opacity: 0; transform: scale(.3); }
+    50% { opacity: 1; transform: scale(1.5); }
+}
+
+.frase-lirios02 {
+    position: absolute;
+    z-index: 100;
+    top: 50%;
+    left: 50%;
+
+    width: 85%;
+    max-width: 850px;
+
+    color: #fff5fc;
+    font-family: Georgia, serif;
+    font-size: clamp(25px, 4vw, 46px);
+    line-height: 1.5;
+    text-align: center;
+
+    text-shadow:
+        0 0 10px #ff8bd2,
+        0 0 25px #e75cae,
+        0 0 45px #bd438f;
+
+    opacity: 0;
+
+    transform: translate(-50%, -40%);
+
+    transition:
+        opacity 3s ease,
+        transform 3s ease;
+
+    pointer-events: none;
+}
+
+.frase-lirios02.visible {
+    opacity: 1;
+    transform: translate(-50%, -50%);
+}
+/* Los lirios nacen desde la parte inferior */
+.lirio-flotante02 {
+    bottom: 0;
+}
+
+/* La lluvia de pétalos comienza a los 12 segundos */
+.petalos-lirios02 .petalo02 {
+    opacity: 0;
+    animation-play-state: paused;
+}
+
+.petalos-lirios02.activo .petalo02 {
+    opacity: .8;
+    animation-play-state: running;
+}
+
+/* ==========================================
+   FRASE DEL JARDÍN DE LIRIOS - EGG 02
+========================================== */
+
+.parte-frase02 {
+    display: block;
+    opacity: 0;
+    transform: translateY(15px);
+    transition:
+        opacity 1.5s ease,
+        transform 1.5s ease;
+    margin-bottom: 12px;
+}
+
+.parte-frase02.aparecer {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* ==========================================
+   EASTER EGG 05 - LA CARTA OLVIDADA
+========================================== */
+
+.ventana-carta05 {
+    position: fixed;
+    inset: 0;
+    z-index: 9999;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 25px;
+    background: rgba(20, 10, 30, 0.85);
+    backdrop-filter: blur(8px);
+}
+
+.ventana-carta05[hidden] {
+    display: none !important;
+}
+
+.contenido-carta05 {
+    position: relative;
+    width: 100%;
+    max-width: 650px;
+    max-height: 90vh;
+    overflow-y: auto;
+    padding: 45px 35px;
+    border-radius: 25px;
+    text-align: center;
+    background: linear-gradient(145deg, #fff8fc, #fce7f3);
+    box-shadow: 0 0 45px rgba(255, 150, 200, 0.3);
+    animation: aparecerCarta05 0.7s ease;
+}
+
+@keyframes aparecerCarta05 {
+    from {
+        opacity: 0;
+        transform: scale(0.8) translateY(30px);
+    }
+
+    to {
+        opacity: 1;
+        transform: scale(1) translateY(0);
+    }
+}
+
+.cerrar-carta05 {
+    position: absolute;
+    top: 12px;
+    right: 20px;
+    border: none;
+    background: none;
+    color: #a34d79;
+    font-size: 35px;
+    cursor: pointer;
+}
+
+.decoracion-carta05 {
+    color: #e58ab5;
+    font-size: 30px;
+    margin-bottom: 15px;
+    animation: latidoDecoracion05 2s infinite;
+}
+
+@keyframes latidoDecoracion05 {
+    50% {
+        transform: scale(1.15);
+    }
+}
+
+.inicio-carta05 h2,
+.lectura-carta05 h2 {
+    color: #a34d79;
+    letter-spacing: 2px;
+    margin-bottom: 15px;
+}
+
+.inicio-carta05 p {
+    color: #79546a;
+    font-size: 17px;
+}
+
+.sobre-carta05 {
+    margin: 30px auto;
+    font-size: 100px;
+    animation: flotarSobre05 2.5s ease-in-out infinite;
+}
+
+@keyframes flotarSobre05 {
+    50% {
+        transform: translateY(-12px) rotate(5deg);
+    }
+}
+
+.boton-carta05 {
+    border: none;
+    border-radius: 30px;
+    padding: 14px 28px;
+    background: linear-gradient(135deg, #e98ab5, #c45b91);
+    color: white;
+    font-weight: bold;
+    letter-spacing: 1px;
+    cursor: pointer;
+    box-shadow: 0 5px 15px rgba(196, 91, 145, 0.25);
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.boton-carta05:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 20px rgba(196, 91, 145, 0.4);
+}
+
+.lectura-carta05 {
+    animation: aparecerLectura05 0.7s ease;
+}
+
+@keyframes aparecerLectura05 {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.papel-carta05 {
+    min-height: 180px;
+    margin: 25px 0;
+    padding: 30px;
+    border-radius: 15px;
+    background: #fffdf9;
+    border: 1px solid #f2d5e3;
+    box-shadow: 0 5px 20px rgba(120, 70, 90, 0.08);
+    text-align: left;
+}
+
+#textoCarta05 {
+    color: #604657;
+    font-family: Georgia, serif;
+    font-size: 19px;
+    line-height: 1.9;
+    white-space: pre-line;
+    margin: 0;
+}
+
+#cursorCarta05 {
+    color: #d66c9e;
+    animation: parpadear05 0.8s infinite;
+}
+
+@keyframes parpadear05 {
+    50% {
+        opacity: 0;
+    }
+}
+
+.sorpresa-carta05 {
+    min-height: 45px;
+    margin: 15px 0;
+    color: #df78a7;
+    font-size: 30px;
+    letter-spacing: 8px;
+}
+
+.sorpresa-carta05.animar {
+    animation: aparecerSorpresa05 0.8s ease;
+}
+
+@keyframes aparecerSorpresa05 {
+    from {
+        opacity: 0;
+        transform: scale(0.3);
+    }
+
+    to {
+        opacity: 1;
+        transform: scale(1);
+    }
+}
+
+.firma-carta05 {
+    padding: 20px 0 5px;
+    color: #89516f;
+    animation: aparecerLectura05 1s ease;
+}
+
+.firma-carta05 h3 {
+    font-family: Georgia, serif;
+    font-style: italic;
+}
+
+.corazon-final05 {
+    margin-top: 15px;
+    font-size: 55px;
+    animation: latidoFinal05 1s infinite;
+}
+
+@keyframes latidoFinal05 {
+    0%, 100% {
+        transform: scale(1);
+    }
+
+    50% {
+        transform: scale(1.3);
+    }
+}
+
+/* =========================================
+   EASTER EGG 06 - ESCONDITE DE ESTRELLAS
+========================================= */
+
+.estrellas-easter06 {
+    position: fixed;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    pointer-events: none;
+    z-index: 1000;
+
+    /* Las estrellas comienzan ocultas */
+    display: none;
+}
+
+/* Mostrar las estrellas cuando se desbloqueen */
+.estrellas-easter06.visible {
+    display: block;
+}
+
+/* ESTRELLAS */
+
+.estrella-azul06,
+.estrella-celeste06 {
+    position: absolute;
+    font-size: 30px;
+    line-height: 1;
+    animation: none !important;
+    transform: none !important;
+}
+
+/* TRES ESTRELLAS AZULES */
+
+.estrella-azul06 {
+    color: #2196F3;
+    text-shadow: 0 0 10px rgba(33, 150, 243, 0.7);
+    pointer-events: none;
+}
+
+.estrella-uno {
+    top: 78%;
+    left: 25%;
+}
+
+.estrella-dos {
+    top: 65%;
+    right: 15%;
+}
+
+.estrella-cuatro {
+    top: 38%;
+    right: 9%;
+}
+
+/* ESTRELLA SECRETA CELESTE */
+
+.estrella-celeste06 {
+    top: 55%;
+    right: 8%;
+    left: auto;
+
+    color: #80D8FF;
+    background: transparent;
+    border: none;
+    padding: 12px;
+    min-width: 54px;
+    min-height: 54px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    cursor: pointer;
+    pointer-events: auto;
+    z-index: 1001;
+
+    text-shadow:
+        0 0 8px #80D8FF,
+        0 0 18px #29B6F6;
+}
+
+
+/* =========================================
+   EASTER EGG 06 - VENTANA DEL REGALO
+========================================= */
+
+.ventana-easter06 {
+    position: fixed;
+    inset: 0;
+    z-index: 2000;
+
+    display: none;
+    align-items: center;
+    justify-content: center;
+
+    background: rgba(5, 12, 35, 0.88);
+    backdrop-filter: blur(8px);
+}
+
+.ventana-easter06.activo {
+    display: flex;
+}
+
+/* CONTENIDO DE LA CAJA */
+
+.contenido-easter06 {
+    text-align: center;
+    color: white;
+    animation: aparecerRegalo06 1s ease;
+}
+
+.titulo-regalo06 {
+    font-family: Georgia, serif;
+    font-size: 30px;
+    color: #d9f3ff;
+    text-shadow: 0 0 15px #80d8ff;
+}
+
+.regalo-easter06 {
+    display: block;
+    margin: 25px auto;
+    padding: 15px;
+
+    background: transparent;
+    border: none;
+
+    font-size: 110px;
+    cursor: pointer;
+
+    animation: flotarRegalo06 2s ease-in-out infinite;
+    transition: transform 0.4s;
+}
+
+.regalo-easter06:hover {
+    transform: scale(1.2);
+}
+
+.indicacion-regalo06 {
+    font-size: 17px;
+    color: #c8eaff;
+}
+
+/* ANIMACIONES DE LA CAJA */
+
+@keyframes aparecerRegalo06 {
+    from {
+        opacity: 0;
+        transform: scale(0.7);
+    }
+
+    to {
+        opacity: 1;
+        transform: scale(1);
+    }
+}
+
+@keyframes flotarRegalo06 {
+    0%, 100% {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateY(-15px);
+    }
+}
+
+/* =========================================
+   EASTER EGG 06 - MARIPOSAS
+========================================= */
+
+.cerrar-easter06 {
+    position: absolute;
+    top: 15px;
+    right: 15px;
+    z-index: 1000;
+    width: 40px;
+    height: 40px;
+    border: none;
+    border-radius: 50%;
+    background: #063866;
+    color: white;
+    font-size: 23px;
+    cursor: pointer;
+}
+
+.cerrar-easter06:hover {
+    background: #0b5799;
+    transform: scale(1.1);
+}
+
+.escenario-mariposas06 {
+    width: 100%;
+    padding: 20px;
+}
+
+.enjambre-mariposas06 {
+    position: relative;
+    width: 100%;
+    max-width: 1100px;
+    height: 600px;
+    margin: 0 auto;
+    overflow: hidden;
+}
+
+.mariposa06 {
+    position: absolute;
+    display: block;
+    transform: translate(-50%, -50%);
+    font-size: 17px;
+    line-height: 1;
+    opacity: 0;
+    transition:
+        left 3.5s ease-in-out,
+        top 3.5s ease-in-out,
+        opacity 1.5s ease;
+    pointer-events: none;
+}
+
+.mensaje-mariposas06 {
+    display: none;
+}
+.texto-caida06 {
+    position: absolute;
+    top: -60px;
+    white-space: nowrap;
+    font-family: Georgia, serif;
+    font-weight: bold;
+    letter-spacing: 4px;
+    pointer-events: none;
+    z-index: 2;
+    animation: caerTexto06 linear forwards;
+}
+
+.euphoria06 {
+    color: #ffb6dc;
+    text-shadow: 0 0 12px #ff69b4;
+}
+
+.iloveyou06 {
+    color: #ffffff;
+    text-shadow: 0 0 12px #ffb6dc;
+}
+
+@keyframes caerTexto06 {
+    0% {
+        transform: translateY(-60px) rotate(-8deg);
+        opacity: 0;
+    }
+
+    15% {
+        opacity: 1;
+    }
+
+    85% {
+        opacity: 1;
+    }
+
+    100% {
+        transform: translateY(110vh) rotate(8deg);
+        opacity: 0;
+    }
+}
+
+/* =========================================
+   EASTER EGG 03 - 100 RAZONES
+========================================= */
+
+/* VENTANAS GENERALES */
+
+.egg03-ventana {
+    position: fixed;
+    inset: 0;
+    z-index: 99999;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 25px;
+    background: rgba(35, 13, 34, 0.82);
+    backdrop-filter: blur(9px);
+    overflow-y: auto;
+}
+
+.egg03-ventana[hidden] {
+    display: none !important;
+}
+
+/* VENTANA DE LA PREGUNTA */
+
+.egg03-pregunta-contenido {
+    position: relative;
+    width: 100%;
+    max-width: 480px;
+    padding: 45px 35px;
+    border-radius: 25px;
+    text-align: center;
+    background: linear-gradient(145deg, #fff7fb, #ffe4ef);
+    box-shadow: 0 15px 50px rgba(0, 0, 0, 0.3);
+    animation: egg03-aparecer 0.6s ease;
+}
+
+.egg03-corazon {
+    font-size: 65px;
+    color: #e77ba7;
+    animation: egg03-latido 1.5s infinite;
+}
+
+.egg03-pregunta-contenido h2 {
+    color: #a94470;
+    font-size: 27px;
+    margin: 12px 0;
+}
+
+.egg03-pregunta-contenido p {
+    color: #70445a;
+    font-size: 17px;
+    line-height: 1.6;
+    margin-bottom: 20px;
+}
+
+#respuestaEaster03 {
+    width: 100%;
+    box-sizing: border-box;
+    padding: 15px;
+    border: 2px solid #edb1ca;
+    border-radius: 12px;
+    outline: none;
+    background: white;
+    color: #743b57;
+    font-size: 17px;
+    text-align: center;
+    transition: 0.3s;
+}
+
+#respuestaEaster03:focus {
+    border-color: #d65f91;
+    box-shadow: 0 0 12px rgba(214, 95, 145, 0.2);
+}
+
+#comprobarEaster03,
+.egg03-boton-volver,
+.egg03-boton-regresar {
+    border: none;
+    border-radius: 30px;
+    padding: 13px 25px;
+    cursor: pointer;
+    font-size: 15px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+#comprobarEaster03 {
+    display: block;
+    width: 100%;
+    margin-top: 20px;
+    background: linear-gradient(135deg, #ed91b5, #cf5d91);
+    color: white;
+    box-shadow: 0 5px 15px rgba(207, 93, 145, 0.25);
+}
+
+#comprobarEaster03:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 20px rgba(207, 93, 145, 0.4);
+}
+
+.egg03-boton-volver {
+    margin-top: 15px;
+    background: transparent;
+    color: #b34d7b;
+}
+
+.egg03-boton-volver:hover {
+    background: rgba(222, 126, 165, 0.15);
+}
+
+.egg03-error {
+    min-height: 22px;
+    color: #d33b65 !important;
+    font-size: 14px !important;
+    margin: 10px 0 0 !important;
+}
+
+/* EXPERIENCIA */
+
+#experienciaEaster03 {
+    align-items: flex-start;
+    background:
+        radial-gradient(circle at 15% 15%, rgba(255, 205, 225, 0.8), transparent 30%),
+        radial-gradient(circle at 85% 80%, rgba(255, 225, 235, 0.8), transparent 30%),
+        linear-gradient(135deg, #fff0f6, #fce0ed, #fff6fa);
+}
+
+.egg03-experiencia {
+    width: 100%;
+    max-width: 1400px;
+    min-height: 100%;
+    padding: 35px 25px 50px;
+    box-sizing: border-box;
+    text-align: center;
+}
+
+.egg03-encabezado {
+    margin: 15px auto 40px;
+    animation: egg03-aparecer 1s ease;
+}
+
+.egg03-encabezado h1 {
+    color: #b94e7b;
+    font-size: 48px;
+    letter-spacing: 5px;
+    margin: 10px 0;
+    text-shadow: 2px 3px 8px rgba(185, 78, 123, 0.15);
+}
+
+.egg03-encabezado p {
+    color: #88516b;
+    font-size: 18px;
+}
+
+.egg03-decoracion {
+    color: #e47da8;
+    font-size: 35px;
+    animation: egg03-latido 2s infinite;
+    display: inline-block;
+}
+
+/* CUADRÍCULA DE NOTITAS */
+
+.egg03-papelitos {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(145px, 1fr));
+    gap: 18px;
+    width: 100%;
+    margin: 0 auto;
+}
+
+/* NOTITAS CERRADAS */
+
+.egg03-papelito {
+    position: relative;
+    min-height: 145px;
+    padding: 22px 15px;
+    box-sizing: border-box;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    border: none;
+    border-radius: 5px 5px 12px 5px;
+    color: #80516a;
+    font-family: Georgia, serif;
+    background: #fffdfb;
+    box-shadow: 3px 5px 12px rgba(117, 59, 83, 0.12);
+    opacity: 0;
+    cursor: pointer;
+    animation: egg03-papel-aparecer 0.7s ease forwards;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.egg03-papelito::before {
+    content: "♡";
+    position: absolute;
+    top: 7px;
+    right: 10px;
+    color: #e58caf;
+    font-size: 20px;
+}
+
+.egg03-papelito::after {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 18px;
+    width: 35px;
+    height: 7px;
+    background: rgba(236, 158, 190, 0.35);
+    transform: rotate(-4deg);
+}
+
+.egg03-papelito:hover {
+    transform: translateY(-9px) rotate(2deg) scale(1.04);
+    box-shadow: 0 12px 25px rgba(164, 73, 111, 0.22);
+    z-index: 2;
+}
+
+.egg03-numero {
+    display: block;
+    color: #c65384;
+    font-size: 14px;
+    font-weight: bold;
+    letter-spacing: 2px;
+    margin-bottom: 12px;
+}
+
+.egg03-icono-nota {
+    font-size: 35px;
+    color: #d77a9e;
+}
+
+/* COLORES DE LAS NOTITAS */
+
+.egg03-papelito:nth-child(4n + 1) {
+    background: #fffdfb;
+}
+
+.egg03-papelito:nth-child(4n + 2) {
+    background: #fff2f6;
+}
+
+.egg03-papelito:nth-child(4n + 3) {
+    background: #fff9e9;
+}
+
+.egg03-papelito:nth-child(4n) {
+    background: #f9f2ff;
+}
+
+/* NOTITA ABIERTA */
+
+.egg03-nota-abierta {
+    position: fixed;
+    inset: 0;
+    z-index: 100001;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 25px;
+    background: rgba(49, 20, 39, 0.72);
+    backdrop-filter: blur(8px);
+    animation: egg03-aparecer 0.25s ease;
+}
+
+.egg03-nota-abierta[hidden] {
+    display: none !important;
+}
+
+.egg03-nota-contenido {
+    position: relative;
+    width: 100%;
+    max-width: 480px;
+    min-height: 300px;
+    box-sizing: border-box;
+    padding: 55px 35px 35px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    border-radius: 8px 8px 22px 8px;
+    background: #fff2f6;
+    box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+    transform: rotate(-1deg);
+    animation: egg03-nota-abrir 0.45s ease;
+}
+
+.egg03-nota-contenido::before {
+    content: "♡";
+    position: absolute;
+    top: 15px;
+    right: 22px;
+    color: #e58caf;
+    font-size: 27px;
+}
+
+.egg03-nota-numero {
+    color: #c65384;
+    font-size: 14px;
+    letter-spacing: 3px;
+    font-weight: bold;
+    margin-bottom: 25px;
+}
+
+.egg03-nota-frase {
+    color: #80516a;
+    font-family: Georgia, serif;
+    font-size: 23px;
+    line-height: 1.7;
+    text-align: center;
+    overflow-wrap: anywhere;
+}
+
+.egg03-cerrar-nota {
+    margin-top: 35px;
+    padding: 13px 25px;
+    border: none;
+    border-radius: 30px;
+    background: linear-gradient(135deg, #ed91b5, #c9568a);
+    color: white;
+    font-size: 14px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.egg03-cerrar-nota:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 7px 18px rgba(173, 73, 117, 0.3);
+}
+
+/* FINAL */
+
+.egg03-final {
+    margin: 65px auto 35px;
+    animation: egg03-aparecer 1s ease;
+}
+
+.egg03-final p {
+    color: #9a5a77;
+    font-size: 19px;
+}
+
+.egg03-final h2 {
+    color: #c65384;
+    font-size: 34px;
+    margin-top: 10px;
+}
+
+.egg03-boton-regresar {
+    margin: 20px auto;
+    padding: 16px 35px;
+    color: white;
+    background: linear-gradient(135deg, #e991b4, #c9568a);
+    box-shadow: 0 6px 18px rgba(173, 73, 117, 0.25);
+}
+
+.egg03-boton-regresar:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 10px 25px rgba(173, 73, 117, 0.35);
+}
+
+/* ANIMACIONES */
+
+@keyframes egg03-aparecer {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes egg03-papel-aparecer {
+    from {
+        opacity: 0;
+        transform: translateY(25px) rotate(-3deg);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0) rotate(0);
+    }
+}
+
+@keyframes egg03-latido {
+    0%, 100% {
+        transform: scale(1);
+    }
+    50% {
+        transform: scale(1.15);
+    }
+}
+
+@keyframes egg03-nota-abrir {
+    from {
+        opacity: 0;
+        transform: scale(0.75) rotate(-7deg);
+    }
+    to {
+        opacity: 1;
+        transform: scale(1) rotate(-1deg);
+    }
+}
+/* =========================================
+   PISTA SECRETA DEL CHIBI - TESORO
+========================================= */
+
+.chibi-pista-wrapper {
+    position: relative;
+    display: inline-block;
+}
+
+.chibi-pista-boton {
+    display: block;
+    padding: 0;
+    margin: 0;
+    border: none;
+    background: transparent;
+    cursor: pointer;
+    font: inherit;
+}
+
+.chibi-pista-boton:focus-visible {
+    outline: 3px solid #d96c9d;
+    outline-offset: 5px;
+    border-radius: 12px;
+}
+
+.chibi-baile {
+    cursor: pointer;
+}
+
+/* BURBUJA DE DIÁLOGO */
+
+.burbuja-pista-tesoro {
+    position: absolute;
+    left: 50%;
+    bottom: calc(100% + 15px);
+    transform: translateX(-50%);
+    z-index: 10000;
+
+    width: max-content;
+    max-width: 280px;
+    box-sizing: border-box;
+    padding: 15px 18px;
+
+    border: 2px solid #f1b4ce;
+    border-radius: 18px;
+    background: #fff7fb;
+
+    color: #963b65;
+    font-family: Georgia, serif;
+    font-size: 15px;
+    line-height: 1.6;
+    text-align: center;
+
+    box-shadow: 0 6px 20px rgba(150, 59, 101, 0.2);
+
+    animation: burbujaChibiAparecer 0.3s ease;
+}
+
+.burbuja-pista-tesoro strong {
+    display: block;
+    margin-top: 5px;
+
+    color: #c65384;
+    font-size: 22px;
+    letter-spacing: 2px;
+    white-space: nowrap;
+}
+
+/* PIQUITO DE LA BURBUJA */
+
+.burbuja-pista-tesoro::after {
+    content: "";
+    position: absolute;
+    top: 100%;
+    left: 50%;
+    transform: translateX(-50%);
+
+    border: 10px solid transparent;
+    border-top-color: #fff7fb;
+}
+
+/* OCULTAR COMPLETAMENTE */
+
+.burbuja-pista-tesoro[hidden] {
+    display: none !important;
+}
+
+/* ANIMACIÓN */
+
+@keyframes burbujaChibiAparecer {
+    from {
+        opacity: 0;
+        transform: translate(-50%, 8px) scale(0.9);
+    }
+
+    to {
+        opacity: 1;
+        transform: translate(-50%, 0) scale(1);
+    }
+}/* ==========================================
+   BOTÓN ESPECIAL DEL TERCER ANIVERSARIO
+========================================== */
+
+.boton-universo-aniversario {
+    display: inline-block;
+    margin-top: 30px;
+    padding: 16px 32px;
+
+    background: linear-gradient(
+        135deg,
+        #963B65,
+        #D96C9D
+    );
+
+    color: white;
+    text-decoration: none;
+    font-size: 15px;
+    font-weight: bold;
+    letter-spacing: 1.5px;
+
+    border: 2px solid rgba(255, 255, 255, 0.7);
+    border-radius: 50px;
+
+    box-shadow:
+        0 0 15px rgba(217, 108, 157, 0.6),
+        0 0 30px rgba(217, 108, 157, 0.3);
+
+    animation: pulsoUniverso 1.8s ease-in-out infinite;
+
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.boton-universo-aniversario:hover {
+    transform: scale(1.08);
+
+    box-shadow:
+        0 0 20px rgba(217, 108, 157, 0.9),
+        0 0 40px rgba(217, 108, 157, 0.6);
+}
+
+.boton-universo-aniversario[hidden] {
+    display: none;
+}
+
+@keyframes pulsoUniverso {
+    0%, 100% {
+        transform: scale(1);
+        box-shadow: 0 0 15px rgba(217, 108, 157, 0.5);
+    }
+
+    50% {
+        transform: scale(1.06);
+        box-shadow: 0 0 30px rgba(217, 108, 157, 0.9);
+    }
+}
+
+/* ==========================================
+   LILY SUGAR - ADAPTACIÓN PARA CELULARES
+   PARTE 1
+========================================== */
+
+@media screen and (max-width: 768px) {
+
+    /* CONFIGURACIÓN GENERAL */
+
+    body {
+        overflow-x: hidden;
+    }
+
+    /* ENCABEZADO */
+
+    .encabezado {
+        margin: 10px;
+        padding: 15px 12px;
+        flex-direction: column;
+        gap: 15px;
+        border-radius: 15px;
+    }
+
+    .encabezado h1 {
+        font-size: 25px;
+    }
+
+    nav {
+        width: 100%;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 12px 18px;
+    }
+
+    nav a {
+        font-size: 16px;
+    }
+
+    /* CONTADOR REGRESIVO */
+
+    .contador {
+        width: calc(100% - 30px);
+        margin: 25px auto;
+        padding: 25px 15px;
+        border-radius: 20px;
+    }
+
+    .contador h2 {
+        font-size: 23px;
+        line-height: 1.4;
+    }
+
+    .fecha-aniversario {
+        font-size: 14px;
+        margin-bottom: 20px;
+    }
+
+    .tiempo {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 12px;
+    }
+
+    .unidad-tiempo {
+        min-width: 0;
+        padding: 15px 8px;
+        box-sizing: border-box;
+    }
+
+    .unidad-tiempo span {
+        font-size: 30px;
+    }
+
+    .unidad-tiempo p {
+        font-size: 11px;
+    }
+
+    /* ÁLBUM */
+
+    .album {
+        width: calc(100% - 24px);
+        margin: 30px auto;
+        padding: 20px 15px;
+        border-radius: 18px;
+    }
+
+    .album h2 {
+        font-size: 25px;
+    }
+
+    .descripcion-album {
+        font-size: 14px;
+        margin-bottom: 25px;
+    }
+
+    .grupo-anio {
+        margin-bottom: 30px;
+    }
+
+    .grupo-anio h3 {
+        font-size: 19px;
+    }
+
+    .galeria {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 12px;
+    }
+
+    .foto {
+        padding: 7px 7px 12px;
+    }
+
+    .foto img {
+        height: 160px;
+    }
+
+    /* PANTALLA DE BIENVENIDA */
+
+    .pantalla-carta {
+        padding: 25px 15px;
+        justify-content: center;
+    }
+
+    .pantalla-carta h1 {
+        font-size: 28px;
+        margin-bottom: 30px;
+    }
+
+    .sobre {
+        width: 200px;
+        height: 130px;
+        margin-bottom: 25px;
+    }
+
+    .tapa-sobre {
+        border-left-width: 100px;
+        border-right-width: 100px;
+        border-top-width: 75px;
+    }
+
+    .corazon {
+        top: 55px;
+        font-size: 30px;
+    }
+
+    .pantalla-carta button {
+        padding: 13px 22px;
+        font-size: 14px;
+    }
+
+    /* PANTALLA DE CONTRASEÑA */
+
+    .pantalla-clave {
+        width: 100%;
+        max-width: 350px;
+        padding: 20px;
+        margin-top: 20px;
+    }
+
+    .pantalla-clave h2 {
+        font-size: 21px;
+    }
+
+    .pantalla-clave p {
+        font-size: 14px;
+        line-height: 1.5;
+    }
+
+    .pantalla-clave input {
+        font-size: 18px;
+        letter-spacing: 5px;
+    }
+
+    /* CARTA DE PRESENTACIÓN */
+
+    .contenido-carta {
+        width: 100%;
+        max-height: 70vh;
+        padding: 22px 18px;
+        margin-top: 20px;
+        border-radius: 12px;
+    }
+
+    .contenido-carta h2 {
+        font-size: 23px;
+        margin-bottom: 22px;
+    }
+
+    .contenido-carta p {
+        font-size: 15px;
+        line-height: 1.75;
+        text-align: left;
+    }
+
+    .contenido-carta h3 {
+        font-size: 25px;
+        margin: 25px 0;
+    }
+}
+
+/* CELULARES PEQUEÑOS */
+
+@media screen and (max-width: 380px) {
+
+    .encabezado h1 {
+        font-size: 22px;
+    }
+
+    nav {
+        gap: 10px;
+    }
+
+    nav a {
+        font-size: 14px;
+    }
+
+    .contador h2 {
+        font-size: 20px;
+    }
+
+    .unidad-tiempo span {
+        font-size: 26px;
+    }
+
+    .galeria {
+        gap: 9px;
+    }
+
+    .foto img {
+        height: 135px;
+    }
+
+    .pantalla-carta h1 {
+        font-size: 25px;
+    }
+
+    .contenido-carta {
+        padding: 18px 15px;
+    }
+}
+
+
+/* ==========================================
+   LILY SUGAR - ADAPTACIÓN PARA CELULARES
+   PARTE 2
+========================================== */
+
+@media screen and (max-width: 768px) {
+
+    /* CORAZONES FLOTANTES */
+
+    .corazones-flotantes span {
+        font-size: 22px;
+    }
+
+    @keyframes flotar-corazon {
+        0% {
+            transform: translateY(0) rotate(0deg);
+            opacity: 0;
+        }
+
+        15% {
+            opacity: 0.8;
+        }
+
+        50% {
+            transform: translateY(-220px) translateX(15px) rotate(20deg);
+            opacity: 0.7;
+        }
+
+        85% {
+            opacity: 0.5;
+        }
+
+        100% {
+            transform: translateY(-450px) translateX(-15px) rotate(-20deg);
+            opacity: 0;
+        }
+    }
+
+    /* SPIDER-MAN */
+
+    .spiderman-container {
+        left: 12px;
+        top: 5px;
+        max-width: 145px;
+    }
+
+    .spiderman-container img {
+        width: 85px;
+        max-width: 100%;
+    }
+
+    .burbuja-spiderman {
+        max-width: 135px;
+        box-sizing: border-box;
+        padding: 9px 12px;
+        margin-top: 5px;
+        border-radius: 15px;
+        font-size: 12px;
+        text-align: center;
+        line-height: 1.4;
+    }
+
+    /* SECCIÓN I LOVE YOU */
+
+    .amor-3d {
+        min-height: 380px;
+        padding: 35px 12px;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        gap: 15px;
+    }
+
+    /* TEXTO I LOVE YOU */
+
+    .amor-3d h2 {
+        font-size: clamp(65px, 19vw, 120px);
+        letter-spacing: 2px;
+        line-height: 0.95;
+        -webkit-text-stroke: 1px #E94F91;
+
+        text-shadow:
+            1px 1px 0 #F45A9A,
+            2px 2px 0 #E94F91,
+            3px 3px 0 #D83D7D,
+            4px 4px 0 #C52D6D,
+            5px 5px 0 #B32264,
+            7px 8px 10px rgba(120, 20, 65, 0.35),
+            0 0 15px rgba(255, 105, 180, 0.6);
+    }
+
+    /* CHIBI */
+
+    .chibi-baile {
+        width: 175px;
+        height: 175px;
+        max-width: 65vw;
+    }
+
+    /* PARTÍCULAS MÁGICAS */
+
+    .particulas-amor span {
+        font-size: 22px;
+    }
+
+    @keyframes magia-flotante {
+        0% {
+            transform: translateY(0) rotate(0deg) scale(0.4);
+            opacity: 0;
+        }
+
+        20% {
+            opacity: 1;
+        }
+
+        50% {
+            transform: translateY(-160px) rotate(90deg) scale(1);
+            opacity: 0.9;
+        }
+
+        80% {
+            opacity: 0.7;
+        }
+
+        100% {
+            transform: translateY(-380px) rotate(180deg) scale(0.5);
+            opacity: 0;
+        }
+    }
+}
+
+/* CELULARES PEQUEÑOS */
+
+@media screen and (max-width: 380px) {
+
+    .spiderman-container {
+        left: 8px;
+    }
+
+    .spiderman-container img {
+        width: 70px;
+    }
+
+    .burbuja-spiderman {
+        max-width: 115px;
+        font-size: 11px;
+        padding: 8px 10px;
+    }
+
+    .amor-3d {
+        min-height: 320px;
+        gap: 10px;
+    }
+
+    .amor-3d h2 {
+        font-size: 18vw;
+        letter-spacing: 1px;
+    }
+
+    .chibi-baile {
+        width: 145px;
+        height: 145px;
+    }
+}
+
+
+
+/* ==========================================
+   LILY SUGAR - ADAPTACIÓN PARA CELULARES
+   PARTE 3
+========================================== */
+
+@media screen and (max-width: 768px) {
+
+    /* ÁLBUM DE EASTER EGGS */
+
+    .album-easter {
+        width: 100%;
+        margin: 30px auto;
+        padding: 18px 12px;
+    }
+
+    .titulo-easter {
+        margin-bottom: 30px;
+    }
+
+    .titulo-easter h2 {
+        font-size: 32px;
+        letter-spacing: 2px;
+    }
+
+    .titulo-easter p {
+        font-size: 15px;
+        line-height: 1.5;
+    }
+
+    /* PROGRESO */
+
+    .progreso-easter {
+        width: 100%;
+        margin: 0 auto 35px;
+        padding: 20px 15px;
+        box-sizing: border-box;
+    }
+
+    .progreso-easter h3 {
+        font-size: 18px;
+        letter-spacing: 2px;
+    }
+
+    .contador-easter {
+        font-size: 38px;
+    }
+
+    .progreso-easter p {
+        font-size: 13px;
+    }
+
+    /* TARJETAS */
+
+    .coleccion-easter {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 13px;
+    }
+
+    .tarjeta-easter {
+        min-height: 190px;
+        padding: 18px 9px;
+        border-radius: 17px;
+    }
+
+    .imagen-easter {
+        width: 65px;
+        height: 65px;
+        margin-bottom: 12px;
+        font-size: 35px;
+    }
+
+    .tarjeta-easter h3 {
+        font-size: 14px;
+        letter-spacing: 1px;
+    }
+
+    .tarjeta-easter p {
+        font-size: 12px;
+        line-height: 1.4;
+    }
+
+    /* MENSAJE FINAL */
+
+    .mensaje-final-easter {
+        margin: 35px auto 15px;
+        padding: 25px 17px;
+        border-radius: 20px;
+    }
+
+    .mensaje-final-easter h2 {
+        font-size: 23px;
+    }
+
+    .mensaje-final-easter p {
+        font-size: 14px;
+        line-height: 1.6;
+    }
+
+    /* EASTER EGG 01 */
+
+    .easter-01 {
+        bottom: 12px;
+    }
+
+    .boton-secreto-01 {
+        width: 30px;
+        height: 30px;
+        font-size: 17px;
+    }
+
+    .nota-secreta-01 {
+        padding: 18px 12px;
+        gap: 15px;
+    }
+
+    .nota-secreta-01 img {
+        max-width: 100%;
+        max-height: 72vh;
+    }
+
+    #cerrarNota01 {
+        padding: 12px 28px;
+        font-size: 14px;
+    }
+
+    /* EASTER EGG 08 - COFRE */
+
+    .easter-cofre-08 {
+        margin-left: -125px;
+    }
+
+    .easter-cofre-08 img {
+        width: 60px;
+        height: 60px;
+    }
+
+    /* CONTRASEÑA EGG 08 */
+
+    .modal-clave-08 {
+        padding: 15px;
+        box-sizing: border-box;
+    }
+
+    .contenido-clave-08 {
+        max-width: 100%;
+        padding: 25px 18px;
+        border-radius: 20px;
+    }
+
+    .contenido-clave-08 h2 {
+        font-size: 22px;
+    }
+
+    .contenido-clave-08 p {
+        font-size: 14px;
+        line-height: 1.5;
+    }
+
+    .contenido-clave-08 form button {
+        padding: 12px 17px;
+        font-size: 13px;
+    }
+
+    /* UNIVERSO DE PARTÍCULAS EGG 08 */
+
+    .cerrar-universo-08 {
+        top: 15px;
+        right: 15px;
+        padding: 10px 16px;
+        font-size: 12px;
+    }
+
+    /* EASTER EGG 09 - PREGUNTA */
+
+    .modal-pregunta-09 {
+        padding: 12px;
+        box-sizing: border-box;
+    }
+
+    .contenido-pregunta-09 {
+        max-width: 100%;
+        padding: 25px 17px;
+        border-radius: 20px;
+    }
+
+    .contenido-pregunta-09 h2 {
+        font-size: 21px;
+    }
+
+    .pregunta-texto-09 {
+        font-size: 16px;
+        line-height: 1.5;
+    }
+
+    .pista-09 {
+        padding: 15px 10px;
+        margin: 17px 0;
+    }
+
+    .rayitas-09 {
+        gap: 4px;
+        flex-wrap: nowrap;
+    }
+
+    .rayitas-09 span {
+        width: 13px;
+        min-width: 0;
+        height: 20px;
+    }
+
+    #formularioPregunta09 input {
+        font-size: 16px;
+    }
+
+    #formularioPregunta09 button {
+        padding: 12px 16px;
+        font-size: 13px;
+    }
+
+    /* EASTER EGG 09 - SORPRESA */
+
+    .sorpresa-09 {
+        padding: 65px 15px 20px;
+    }
+
+    .imagen-sorpresa-09 {
+        max-width: 100%;
+        max-height: 40vh;
+        margin-bottom: 25px;
+    }
+
+    .texto-progresivo-09 {
+        font-size: 18px;
+        line-height: 1.6;
+        min-height: 50px;
+    }
+
+    .cerrar-sorpresa-09 {
+        top: 12px;
+        right: 12px;
+        padding: 10px 15px;
+        font-size: 12px;
+    }
+
+    /* EASTER EGG 04 - ERROR */
+
+    .contenedor-error {
+        padding: 20px 15px;
+    }
+
+    .contenedor-error h1 {
+        font-size: 75px;
+    }
+
+    .contenedor-error h2 {
+        font-size: 21px;
+    }
+
+    .contenedor-error p {
+        font-size: 14px;
+        line-height: 1.6;
+    }
+
+    .icono-error {
+        width: 70px;
+        height: 70px;
+    }
+
+    /* CONTRASEÑA EGG 04 */
+
+    .modal-clave04 {
+        padding: 15px;
+        box-sizing: border-box;
+    }
+
+    .contenido-clave04 {
+        width: 100%;
+        max-width: 350px;
+        padding: 28px 20px;
+    }
+
+    .contenido-clave04 h2 {
+        font-size: 20px;
+    }
+
+    /* CARTA EGG 04 */
+
+    .sorpresa-easter04 {
+        padding: 15px;
+    }
+
+    .imagen-nota04 {
+        max-width: 100%;
+        max-height: 80vh;
+    }
+
+    .cerrar-sorpresa04 {
+        top: 12px;
+        right: 12px;
+        width: 38px;
+        height: 38px;
+        font-size: 24px;
+    }
+
+    /* ESCONDITES */
+
+    .escondite-lily {
+        font-size: 22px;
+    }
+
+    .escondite-02 {
+        top: 75px;
+        left: 5%;
+    }
+
+    .escondite-05 {
+        top: -10px;
+        left: 75%;
+    }
+
+    .escondite-07 {
+        top: 500px;
+        right: 6%;
+    }
+
+    .escondite-09 {
+        top: 1150px;
+        left: 78%;
+    }
+
+    /* DECORACIONES */
+
+    .adorno-lily {
+        font-size: 19px;
+    }
+
+    /* CORAZONES Y MARIPOSAS */
+
+    .corazon-extra,
+    .mariposa-extra {
+        font-size: 18px;
+    }
+
+    /* PNG CON BURBUJA */
+
+    .mensaje-png-lily {
+        right: 12px;
+        bottom: 12px;
+        gap: 6px;
+        max-width: 125px;
+    }
+
+    .mensaje-png-lily img {
+        width: 95px;
+        max-width: 100%;
+    }
+
+    .burbuja-png-lily {
+        max-width: 125px;
+        padding: 10px 12px;
+        font-size: 12px;
+        line-height: 1.4;
+        border-radius: 16px;
+    }
+
+    .burbuja-png-lily::after {
+        width: 14px;
+        height: 14px;
+        bottom: -9px;
+    }
+}
+
+/* ==========================================
+   CELULARES PEQUEÑOS
+========================================== */
+
+@media screen and (max-width: 380px) {
+
+    .titulo-easter h2 {
+        font-size: 27px;
+    }
+
+    .coleccion-easter {
+        gap: 9px;
+    }
+
+    .tarjeta-easter {
+        min-height: 175px;
+        padding: 15px 7px;
+    }
+
+    .imagen-easter {
+        width: 55px;
+        height: 55px;
+        font-size: 30px;
+    }
+
+    .tarjeta-easter h3 {
+        font-size: 12px;
+    }
+
+    .contador-easter {
+        font-size: 33px;
+    }
+
+    .contenido-clave-08 {
+        padding: 22px 15px;
+    }
+
+    .contenido-pregunta-09 {
+        padding: 22px 12px;
+    }
+
+    .rayitas-09 {
+        gap: 3px;
+    }
+
+    .rayitas-09 span {
+        width: 11px;
+    }
+
+    .mensaje-png-lily {
+        right: 8px;
+        bottom: 8px;
+        max-width: 105px;
+    }
+
+    .mensaje-png-lily img {
+        width: 78px;
+    }
+
+    .burbuja-png-lily {
+        max-width: 105px;
+        font-size: 11px;
+        padding: 8px 9px;
+    }
+}
+
+
+/* =========================================
+   ADAPTACIÓN MÓVIL - EGG 02, 03, 05 Y 06
+   ========================================= */
+
+@media screen and (max-width: 768px) {
+
+    /* =====================================
+       EGG 02 - JARDÍN MÁGICO DE LIRIOS
+    ===================================== */
+
+    .cerrar-lirios02 {
+        top: 12px;
+        right: 12px;
+        width: 40px;
+        height: 40px;
+        font-size: 27px;
+    }
+
+    .corazon-jardin02 {
+        font-size: clamp(85px, 25vw, 130px);
+    }
+
+    .lirio-flotante02 {
+        max-width: 42vw;
+        filter: drop-shadow(0 0 9px rgba(255,180,230,.65));
+    }
+
+    .frase-lirios02 {
+        width: 90%;
+        max-width: 100%;
+        padding: 0 8px;
+        font-size: clamp(21px, 6vw, 30px);
+        line-height: 1.45;
+    }
+
+    .parte-frase02 {
+        margin-bottom: 9px;
+    }
+
+    .petalo02 {
+        max-width: 18px;
+        max-height: 18px;
+    }
+
+
+    /* =====================================
+       EGG 05 - LA CARTA OLVIDADA
+    ===================================== */
+
+    .ventana-carta05 {
+        padding: 12px;
+        align-items: center;
+    }
+
+    .contenido-carta05 {
+        width: 100%;
+        max-width: 100%;
+        max-height: 88vh;
+        padding: 42px 18px 25px;
+        border-radius: 20px;
+    }
+
+    .cerrar-carta05 {
+        top: 8px;
+        right: 13px;
+        font-size: 30px;
+    }
+
+    .decoracion-carta05 {
+        font-size: 25px;
+        margin-bottom: 10px;
+    }
+
+    .inicio-carta05 h2,
+    .lectura-carta05 h2 {
+        font-size: 21px;
+        letter-spacing: 1px;
+        line-height: 1.4;
+    }
+
+    .inicio-carta05 p {
+        font-size: 15px;
+        line-height: 1.6;
+    }
+
+    .sobre-carta05 {
+        margin: 20px auto;
+        font-size: 75px;
+    }
+
+    .boton-carta05 {
+        max-width: 100%;
+        padding: 13px 22px;
+        font-size: 14px;
+    }
+
+    .papel-carta05 {
+        min-height: 150px;
+        margin: 18px 0;
+        padding: 20px 15px;
+        border-radius: 12px;
+    }
+
+    #textoCarta05 {
+        font-size: 16px;
+        line-height: 1.75;
+        overflow-wrap: anywhere;
+    }
+
+    .sorpresa-carta05 {
+        font-size: 24px;
+        letter-spacing: 5px;
+    }
+
+    .firma-carta05 {
+        padding: 15px 0 5px;
+    }
+
+    .firma-carta05 h3 {
+        font-size: 19px;
+    }
+
+    .corazon-final05 {
+        font-size: 45px;
+    }
+
+
+    /* =====================================
+       EGG 06 - ESCONDITE DE ESTRELLAS
+    ===================================== */
+
+    .estrella-azul06,
+    .estrella-celeste06 {
+        font-size: 25px;
+    }
+
+    .estrella-uno {
+        top: 78%;
+        left: 15%;
+    }
+
+    .estrella-dos {
+        top: 65%;
+        right: 12%;
+    }
+
+    .estrella-cuatro {
+        top: 38%;
+        right: 8%;
+    }
+
+    .estrella-celeste06 {
+        top: 55%;
+        right: 5%;
+        left: auto;
+        padding: 12px;
+        min-width: 52px;
+        min-height: 52px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        z-index: 1001;
+        pointer-events: auto;
+        cursor: pointer;
+    }
+
+
+    /* =====================================
+       EGG 06 - VENTANA DE MARIPOSAS
+    ===================================== */
+
+    .cerrar-easter06 {
+        top: 10px;
+        right: 10px;
+        width: 38px;
+        height: 38px;
+        font-size: 21px;
+    }
+
+    .escenario-mariposas06 {
+        width: 100%;
+        padding: 10px;
+        box-sizing: border-box;
+    }
+
+    .enjambre-mariposas06 {
+        width: 100%;
+        height: 75vh;
+        min-height: 400px;
+        max-height: 600px;
+    }
+
+    .mariposa06 {
+        font-size: 14px;
+    }
+
+    .texto-caida06 {
+        max-width: 95%;
+        font-size: clamp(13px, 4vw, 20px);
+        letter-spacing: 2px;
+        white-space: normal;
+        text-align: center;
+    }
+
+
+    /* =====================================
+       EGG 03 - VENTANA DE PREGUNTA
+    ===================================== */
+
+    .egg03-ventana {
+        padding: 12px;
+        align-items: center;
+    }
+
+    .egg03-pregunta-contenido {
+        width: 100%;
+        max-width: 100%;
+        padding: 35px 20px;
+        border-radius: 20px;
+    }
+
+    .egg03-corazon {
+        font-size: 52px;
+    }
+
+    .egg03-pregunta-contenido h2 {
+        font-size: 22px;
+        line-height: 1.4;
+    }
+
+    .egg03-pregunta-contenido p {
+        font-size: 15px;
+        line-height: 1.6;
+    }
+
+    #respuestaEaster03 {
+        padding: 13px 10px;
+        font-size: 16px;
+    }
+
+    #comprobarEaster03,
+    .egg03-boton-volver,
+    .egg03-boton-regresar {
+        font-size: 14px;
+        padding: 13px 20px;
+    }
+
+
+    /* =====================================
+       EGG 03 - EXPERIENCIA DE 100 RAZONES
+    ===================================== */
+
+    .egg03-experiencia {
+        padding: 20px 12px 35px;
+    }
+
+    .egg03-encabezado {
+        margin: 10px auto 25px;
+    }
+
+    .egg03-encabezado h1 {
+        font-size: clamp(25px, 7vw, 36px);
+        letter-spacing: 2px;
+        line-height: 1.3;
+    }
+
+    .egg03-encabezado p {
+        font-size: 15px;
+        line-height: 1.5;
+    }
+
+    .egg03-decoracion {
+        font-size: 28px;
+    }
+
+    .egg03-papelitos {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 10px;
+    }
+
+    .egg03-papelito {
+        min-height: 120px;
+        padding: 18px 10px;
+    }
+
+    .egg03-numero {
+        font-size: 12px;
+        letter-spacing: 1px;
+        margin-bottom: 8px;
+    }
+
+    .egg03-icono-nota {
+        font-size: 29px;
+    }
+
+
+    /* =====================================
+       EGG 03 - NOTITA ABIERTA
+    ===================================== */
+
+    .egg03-nota-abierta {
+        padding: 12px;
+    }
+
+    .egg03-nota-contenido {
+        width: 100%;
+        max-width: 100%;
+        min-height: 260px;
+        padding: 48px 22px 25px;
+    }
+
+    .egg03-nota-numero {
+        font-size: 12px;
+        margin-bottom: 18px;
+    }
+
+    .egg03-nota-frase {
+        font-size: 19px;
+        line-height: 1.6;
+    }
+
+    .egg03-cerrar-nota {
+        margin-top: 25px;
+        padding: 12px 22px;
+    }
+
+
+    /* =====================================
+       EGG 03 - FINAL
+    ===================================== */
+
+    .egg03-final {
+        margin: 40px auto 25px;
+    }
+
+    .egg03-final p {
+        font-size: 16px;
+        line-height: 1.5;
+    }
+
+    .egg03-final h2 {
+        font-size: 27px;
+        line-height: 1.4;
+    }
+
+    .egg03-boton-regresar {
+        padding: 14px 25px;
+    }
+
+
+    /* =====================================
+       PISTA DEL CHIBI - TESORO
+    ===================================== */
+
+    .burbuja-pista-tesoro {
+        width: min(260px, 85vw);
+        max-width: 85vw;
+        padding: 12px 14px;
+        font-size: 13px;
+        line-height: 1.5;
+        bottom: calc(100% + 12px);
+    }
+
+    .burbuja-pista-tesoro strong {
+        font-size: 19px;
+        letter-spacing: 1px;
+    }
+
+
+    /* =====================================
+       BOTÓN DEL TERCER ANIVERSARIO
+    ===================================== */
+
+    .boton-universo-aniversario {
+        max-width: calc(100% - 30px);
+        box-sizing: border-box;
+        margin-top: 22px;
+        padding: 14px 20px;
+        font-size: 13px;
+        letter-spacing: 1px;
+        text-align: center;
+        line-height: 1.5;
+    }
+}
+
+
+/* =========================================
+   AJUSTES PARA CELULARES PEQUEÑOS
+   ========================================= */
+
+@media screen and (max-width: 380px) {
+
+    .egg03-experiencia {
+        padding: 15px 9px 30px;
+    }
+
+    .egg03-papelitos {
+        gap: 8px;
+    }
+
+    .egg03-papelito {
+        min-height: 105px;
+        padding: 15px 7px;
+    }
+
+    .egg03-nota-frase {
+        font-size: 17px;
+    }
+
+    .egg03-encabezado h1 {
+        font-size: 25px;
+    }
+
+    .boton-universo-aniversario {
+        font-size: 12px;
+        padding: 12px 15px;
+    }
+
+    .enjambre-mariposas06 {
+        min-height: 350px;
+    }
+}

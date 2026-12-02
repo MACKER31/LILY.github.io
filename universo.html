@@ -1,0 +1,96 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#090817">
+    <title>LILY SUGAR | Nuestro Universo</title>
+
+    <link rel="stylesheet" href="universo.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+    <script type="importmap">
+    {
+        "imports": {
+            "three": "https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js",
+            "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/"
+        }
+    }
+    </script>
+</head>
+
+<body>
+
+    <div id="universo">
+
+        <div class="fondo-brillante"></div>
+
+        <div id="pantallaEntrada">
+            <div class="entrada-contenido">
+                <div class="entrada-corazon">♡</div>
+                <p class="sobrelinea">LILY SUGAR PRESENTA</p>
+                <h1>Nuestro Universo</h1>
+                <p class="entrada-descripcion">
+                    Un pequeño universo creado con todo mi amor para ti.
+                </p>
+                <button id="btnEntrar">ENTRAR A NUESTRO UNIVERSO ✨</button>
+                <p class="entrada-pie">Hay un universo entero esperándote...</p>
+            </div>
+        </div>
+
+        <div id="cargando">
+            <div class="cargando-corazon">♡</div>
+            <p>Preparando nuestro universo...</p>
+        </div>
+
+        <div id="escena3D"></div>
+
+        <header class="encabezado-universo">
+            <div class="marca-universo">LILY SUGAR <span>♡</span></div>
+            <div class="indicador-universo">NUESTRO PEQUEÑO INFINITO</div>
+        </header>
+
+        <div class="instrucciones">
+            <span>✦ Arrastra para explorar</span>
+            <span>✦ Usa la rueda para acercarte</span>
+            <span>✦ Pulsa los objetos para descubrirlos</span>
+        </div>
+
+        <div class="controles-musica">
+            <button id="btnMusica" aria-label="Reproducir o pausar música">Ⅱ</button>
+            <div class="musica-info">
+                <span>MÚSICA DEL UNIVERSO</span>
+                <input id="volumenMusica" type="range" min="0" max="1" step="0.01" value="0.45">
+            </div>
+        </div>
+
+        <button id="btnVistaCompleta" class="boton-vista">⌖ CENTRAR VISTA</button>
+
+        <div id="modalRecuerdo" class="modal">
+            <div class="modal-contenido">
+                <button class="modal-cerrar" id="cerrarModal">×</button>
+                <div id="contenidoRecuerdo"></div>
+            </div>
+        </div>
+
+        <div id="avisoInteraccion">
+            Toca un recuerdo para descubrirlo ♡
+        </div>
+
+        <audio id="musicaUniverso" loop preload="auto">
+            <source src="MUSICA/universo.mp3" type="audio/mpeg">
+        </audio>
+
+        <video id="videoUniverso" playsinline preload="metadata">
+            <source src="FOTOS FINALES/VIDEO1.mp4" type="video/mp4">
+        </video>
+
+    </div>
+
+    <script type="module" src="universo.js"></script>
+
+</body>
+</html>

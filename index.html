@@ -1,0 +1,559 @@
+
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LILY SUGAR</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- PANTALLA DE BIENVENIDA Y CARTA -->
+
+    <section class="pantalla-carta" id="pantallaCarta">
+
+        <h1>LILY SUGAR ♡</h1>
+
+        <div class="sobre" id="sobre">
+            <div class="cuerpo-sobre"></div>
+            <div class="tapa-sobre"></div>
+            <div class="corazon">♡</div>
+        </div>
+
+        <button type="button" id="leerCarta">
+            LEER CARTA 💌
+        </button>
+
+        <!-- PANTALLA DE CONTRASEÑA -->
+
+        <div class="pantalla-clave" id="pantallaClave" hidden>
+
+            <h2>Una pequeña pregunta ♡</h2>
+            <p>¿Recuerdas el día en que nos conocimos?</p>
+
+            <input
+                type="password"
+                id="clave"
+                placeholder="DD / MM / AA"
+                maxlength="6"
+                inputmode="numeric"
+                autocomplete="off"
+            >
+
+            <p class="pista">
+                Pista: El día que nuestros caminos se cruzaron...
+            </p>
+
+            <button type="button" id="desbloquear">
+                DESBLOQUEAR CARTA ♡
+            </button>
+
+            <p id="mensajeError" aria-live="polite"></p>
+
+        </div>
+
+        <!-- CONTENIDO DE LA CARTA -->
+
+        <div class="contenido-carta" id="contenidoCarta" hidden>
+
+            <h2>Para alguien muy especial ♡</h2>
+
+            <p>Hola, mi amor.</p>
+
+            <p>
+                Debes de estar cansada. Sé que quizás no hemos tenido mucho tiempo para hablar.
+                Tengo tantas cosas que decirte, pero no se ha dado la situación.
+                Por eso, hoy te dedico estas palabras.
+            </p>
+
+            <p>
+                Entre conflictos y problemas, las pequeñas llamas de aquel fuego que en algún
+                momento brillaba y calentaba con intensidad nuestro amor parecen irse
+                desvaneciendo. A pesar de ello, he de mantenerme firme.
+            </p>
+
+            <p>
+                Sé que ya hablamos de esto miles de veces: conversación tras conversación,
+                silencios incómodos, sonrisas falsas, llantos ausentes y promesas rotas.
+            </p>
+
+            <p>
+                Te amo, pero no siento tu amor. Siento que me amas, pero ¿por qué no me siento
+                amado? Siempre había amado sin siquiera preocuparme por cómo me sentía yo,
+                sin importarme las ilusiones e inseguridades que invadían mi corazón con el
+                pasar del tiempo.
+            </p>
+
+            <p>
+                Aquel día dijiste que no sabías si aún me amabas, y no sé si ya has aclarado
+                tus dudas. Yo ya tomé mi decisión, y definitivamente no es la de dejarte ir.
+            </p>
+
+            <p>
+                Porque prefiero romperme sabiendo que te amé hasta mi último aliento,
+                antes que romperme intentando olvidar algo que pudo haber sido para siempre.
+            </p>
+
+            <p>
+                Tuve una de esas noches de pensamientos, de esas en las que te consume el
+                insomnio. El destino es caprichoso y no sé dónde iremos a parar, pero por eso
+                te obsequio este lugar, en donde llevarás una parte de mí siempre y a todas
+                partes... mientras tengas internet, claro. Jajajaja.
+            </p>
+
+            <p>
+                Espero que al menos pueda calmar tu tristeza cuando no pueda estar contigo,
+                acompañarte cuando estemos distanciados o sacarte una sonrisa cuando esté ocupado.
+            </p>
+
+            <p>
+                Te amo y te amaré. No es una promesa, es un hecho.
+            </p>
+
+            <h3>♡</h3>
+
+            <button type="button" id="continuar">
+                CONTINUAR ♡
+            </button>
+
+        </div>
+
+    </section>
+<header class="encabezado">
+        <h1>LILY SUGAR ♡</h1>
+
+        <nav>
+            <a href="index.html">INICIO</a>
+            <a href="EASTEREGGS.html">EASTER EGG</a>
+            <a href="ERROR.html">FUERA DE SERVICIO</a>
+        </nav>
+    </header>
+    <main>
+
+   <!-- CONTADOR REGRESIVO -->
+
+<section class="contador">
+
+    <h2>¡Nuestro día especial se acerca! ♡</h2>
+
+    <p class="fecha-aniversario">
+        28 de diciembre de 2026
+    </p>
+
+    <div class="tiempo">
+
+        <div class="unidad-tiempo">
+            <span id="dias">00</span>
+            <p>DÍAS</p>
+        </div>
+
+        <div class="unidad-tiempo">
+            <span id="horas">00</span>
+            <p>HORAS</p>
+        </div>
+
+        <div class="unidad-tiempo">
+            <span id="minutos">00</span>
+            <p>MINUTOS</p>
+        </div>
+
+        <div class="unidad-tiempo">
+            <span id="segundos">00</span>
+            <p>SEGUNDOS</p>
+        </div>
+
+    </div>
+
+    <!-- BOTÓN QUE APARECERÁ EL DÍA DEL ANIVERSARIO -->
+    <a href="universo.html"
+       id="botonUniversoAniversario"
+       class="boton-universo-aniversario"
+       hidden>
+        FELICIDADES, MI AMOR ♡
+    </a>
+
+</section>
+    
+
+        <!-- CORAZONES FLOTANTES -->
+
+        <div class="corazones-flotantes" aria-hidden="true">
+            <span>♥</span>
+            <span>♡</span>
+            <span>♥</span>
+            <span>♡</span>
+            <span>♥</span>
+            <span>♡</span>
+            <span>♥</span>
+            <span>♡</span>
+        </div>
+
+        <!-- SPIDER-MAN -->
+
+        <div class="spiderman-container">
+
+            <img
+                src="imagenes/spiderman.png"
+                alt="Spider-Man colgado de su telaraña"
+            >
+
+            <div class="burbuja-spiderman"></div>
+
+        </div>
+
+        <!-- =====================================
+             EASTER EGG 09 - PREGUNTA
+        ===================================== -->
+
+        <div class="modal-pregunta-09" id="modalPregunta09" hidden>
+
+            <div class="contenido-pregunta-09">
+
+                <h2>♡ Un pequeño secreto ♡</h2>
+
+                <p class="pregunta-texto-09">
+                    Estoy pensando en una canción...
+                    ¿sabes cuál es?
+                </p>
+
+                <div class="pista-09">
+
+                    <span>PISTA</span>
+
+                    <p>Esta canción pertenece al álbum:</p>
+
+                    <strong>LOVE YOURSELF 轉 'TEAR'</strong>
+
+                </div>
+
+                <p class="instruccion-09">
+                    ESCRIBE EL NOMBRE DE LA CANCIÓN
+                </p>
+
+                <div class="rayitas-09">
+                    <span></span><span></span><span></span><span></span>
+                    <span></span><span></span><span></span><span></span>
+                    <span></span><span></span><span></span><span></span>
+                    <span></span><span></span>
+                </div>
+
+                <p class="contador-letras-09">
+                    14 letras · Sin contar el espacio
+                </p>
+
+                <form id="formularioPregunta09">
+
+                    <input
+                        type="text"
+                        id="respuesta09"
+                        placeholder="Escribe tu respuesta..."
+                        autocomplete="off"
+                        required
+                    >
+
+                    <p id="errorPregunta09"></p>
+
+                    <button type="submit">
+                        DESCUBRIR ♡
+                    </button>
+
+                    <button type="button" id="cerrarPregunta09">
+                        VOLVER
+                    </button>
+
+                </form>
+
+            </div>
+
+        </div>
+
+        <!-- =====================================
+             EASTER EGG 09 - SORPRESA FINAL
+        ===================================== -->
+
+        <div class="sorpresa-09" id="sorpresa09" hidden>
+
+            <button
+                class="cerrar-sorpresa-09"
+                id="cerrarSorpresa09"
+            >
+                CERRAR ♡
+            </button>
+
+            <div class="contenido-sorpresa-09">
+
+                <img
+                    src="imagenes/imagen-easter-09.png"
+                    alt="Un recuerdo especial"
+                    class="imagen-sorpresa-09"
+                >
+
+                <div
+                    class="texto-progresivo-09"
+                    id="textoProgresivo09">
+                </div>
+
+            </div>
+
+        </div>
+
+        <!-- SECCIÓN AMOR 3D -->
+
+        <section class="amor-3d">
+
+            <div class="particulas-amor">
+
+                <span aria-hidden="true">✦</span>
+                <span aria-hidden="true">✧</span>
+                <span aria-hidden="true">♡</span>
+                <span aria-hidden="true">4</span>
+                <span aria-hidden="true">✦</span>
+                <span aria-hidden="true">♡</span>
+                <span aria-hidden="true">✧</span>
+                <span aria-hidden="true">✨</span>
+                <span aria-hidden="true">✦</span>
+                <span aria-hidden="true">♡</span>
+
+            </div>
+
+            <div class="texto-amor">
+
+                <h2>
+                    <span>I LOVE</span>
+                    <span>YOU</span>
+                </h2>
+
+            </div>
+
+            <!-- EASTER EGG 01 -->
+
+            <div class="easter-01">
+
+                <button
+                    class="boton-secreto-01"
+                    id="botonSecreto01"
+                    aria-label="Descubrir secreto"
+                >
+                    ♡
+                </button>
+
+                <!-- =====================================
+                     EASTER EGG 08 - COFRE SECRETO
+                ===================================== -->
+
+                <div class="easter-cofre-08">
+
+                    <button
+                        id="cofreSecreto08"
+                        aria-label="Cofre misterioso"
+                    >
+
+                        <img
+                            id="imagenCofre08"
+                            src="imagenes/cofre-cerrado.png"
+                            alt="Cofre misterioso cerrado"
+                        >
+
+                    </button>
+
+                </div>
+
+                <!-- VENTANA PARA LA CONTRASEÑA -->
+
+                <div
+                    class="modal-clave-08"
+                    id="modalClave08"
+                    hidden
+                >
+
+                    <div class="contenido-clave-08">
+
+                        <h2>♡ Un pequeño secreto ♡</h2>
+
+                        <p>
+                            Solo quien conoce la llave podrá abrirlo...
+                        </p>
+
+                        <form id="formularioClave08">
+
+                            <input
+                                type="password"
+                                id="claveEaster08"
+                                placeholder="Escribe la contraseña..."
+                                autocomplete="off"
+                                required
+                            >
+
+                            <p
+                                id="errorClave08"
+                                class="error-clave-08">
+                            </p>
+
+                            <button type="submit">
+                                ABRIR COFRE ♡
+                            </button>
+
+                            <button
+                                type="button"
+                                id="cancelarClave08"
+                            >
+                                VOLVER
+                            </button>
+
+                        </form>
+
+                    </div>
+
+                </div>
+
+                <!-- NOTITA EGG01 -->
+
+                <div
+                    class="nota-secreta-01"
+                    id="notaSecreta01"
+                    hidden
+                >
+
+                    <img
+                        src="imagenes/easter-01.png"
+                        alt="Una notita especial"
+                    >
+
+                    <button id="cerrarNota01">
+                        CERRAR ♡
+                    </button>
+
+                </div>
+
+            </div>
+
+          <div class="chibi-pista-wrapper">
+
+    <button
+        type="button"
+        id="chibiPistaTesoro"
+        class="chibi-pista-boton"
+        aria-label="Escuchar una pista secreta"
+    >
+        <img
+            src="imagenes/chibi1.webp"
+            alt="Chibi bailando"
+            class="chibi-baile"
+        >
+    </button>
+
+    <div
+        id="burbujaPistaTesoro"
+        class="burbuja-pista-tesoro"
+        role="status"
+        aria-live="polite"
+        hidden
+    >
+        Solo te puedo decir que la clave es
+        <strong>_ _ 8 7 _</strong>
+    </div>
+
+</div>
+
+        </section>
+
+    </main>
+
+    <!-- =====================================
+         EASTER EGG 06 - ESTRELLAS SECRETAS
+    ===================================== -->
+
+    <div class="estrellas-easter06">
+
+        <span class="estrella-azul06 estrella-uno">✦</span>
+
+        <span class="estrella-azul06 estrella-dos">✦</span>
+
+        <button
+            type="button"
+            id="botonEaster06"
+            class="estrella-celeste06"
+            aria-label="Descubrir regalo secreto"
+        >
+            ✦
+        </button>
+
+        <span class="estrella-azul06 estrella-cuatro">✦</span>
+
+    </div>
+
+    <!-- =====================================
+         EASTER EGG 06 - VENTANA DEL REGALO
+    ===================================== -->
+
+    <div id="ventanaEaster06" class="ventana-easter06">
+
+        <button
+            type="button"
+            id="cerrarEaster06"
+            class="cerrar-easter06"
+            aria-label="Cerrar ventana"
+        >
+            ✕
+        </button>
+
+        <div class="contenido-easter06">
+
+            <p class="titulo-regalo06">
+                Tengo algo para ti...
+            </p>
+
+            <button
+                type="button"
+                id="regaloEaster06"
+                class="regalo-easter06"
+                aria-label="Abrir regalo"
+            >
+                🎁
+            </button>
+
+            <p class="indicacion-regalo06">
+                Hay una sorpresa esperándote 💙
+            </p>
+
+        </div>
+
+        <div
+            id="escenarioMariposas06"
+            class="escenario-mariposas06"
+            aria-live="polite"
+            hidden
+        >
+
+            <div
+                id="enjambreMariposas06"
+                class="enjambre-mariposas06">
+            </div>
+
+            <p
+                id="mensajeMariposas06"
+                class="mensaje-mariposas06">
+            </p>
+
+        </div>
+
+    </div>
+
+    <!-- MÚSICA EGG06 -->
+
+    <audio
+        id="musicaEaster06"
+        src="MUSICA/easter-06.mp3"
+        preload="auto">
+    </audio>
+
+    <!-- SCRIPTS -->
+
+    <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+    <script src="script.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,1913 @@
+
+/* ==========================================
+   LILY SUGAR — NUESTRO UNIVERSO
+   DISEÑO VISUAL MEJORADO
+========================================== */
+
+/* ==========================================
+   1. CONFIGURACIÓN GENERAL
+========================================== */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --rosa: #ff91d0;
+    --rosa-claro: #ffc1e8;
+    --azul: #a9c5ff;
+    --violeta: #b99aff;
+    --fondo: #080817;
+    --texto: #f8eaff;
+    --cristal: rgba(22, 17, 48, .72);
+    --borde: rgba(222, 174, 255, .28);
+}
+
+html,
+body {
+    width: 100%;
+    height: 100%;
+    overflow: hidden;
+    background: var(--fondo);
+    font-family: 'Poppins', sans-serif;
+}
+
+body {
+    color: white;
+}
+
+button,
+input {
+    font: inherit;
+}
+
+button {
+    -webkit-tap-highlight-color: transparent;
+}
+
+button:focus-visible,
+input:focus-visible {
+    outline: 2px solid var(--rosa-claro);
+    outline-offset: 4px;
+}
+
+#universo {
+    position: relative;
+    isolation: isolate;
+    width: 100%;
+    height: 100%;
+    overflow: hidden;
+    background:
+        radial-gradient(ellipse at 50% 50%, #211638 0%, #100e25 48%, #050510 100%);
+}
+
+/* ==========================================
+   2. ESCENA 3D
+========================================== */
+
+#escena3D {
+    position: absolute;
+    inset: 0;
+    z-index: 1;
+}
+
+#escena3D canvas {
+    display: block;
+    width: 100%;
+    height: 100%;
+    outline: none;
+    touch-action: none;
+}
+
+/* ==========================================
+   3. ATMÓSFERA DEL UNIVERSO
+========================================== */
+
+.fondo-brillante {
+    position: absolute;
+    inset: 0;
+    z-index: 0;
+    pointer-events: none;
+    overflow: hidden;
+
+    background:
+        radial-gradient(circle at 15% 20%, rgba(99, 113, 255, .16), transparent 34%),
+        radial-gradient(circle at 85% 75%, rgba(255, 91, 187, .16), transparent 35%),
+        radial-gradient(circle at 50% 100%, rgba(132, 81, 220, .10), transparent 45%);
+
+    animation: atmosferaRespira 12s ease-in-out infinite alternate;
+}
+
+.fondo-brillante::before,
+.fondo-brillante::after {
+    content: "";
+    position: absolute;
+    width: 45vw;
+    height: 45vw;
+    min-width: 250px;
+    min-height: 250px;
+    border-radius: 50%;
+    filter: blur(90px);
+    opacity: .15;
+    pointer-events: none;
+}
+
+.fondo-brillante::before {
+    top: -15%;
+    left: -12%;
+    background: #766aff;
+    animation: nubeFlotante 18s ease-in-out infinite alternate;
+}
+
+.fondo-brillante::after {
+    right: -12%;
+    bottom: -20%;
+    background: #ff62c5;
+    animation: nubeFlotante 22s ease-in-out infinite alternate-reverse;
+}
+
+/* ==========================================
+   4. PANTALLA DE ENTRADA
+========================================== */
+
+#pantallaEntrada {
+    position: absolute;
+    inset: 0;
+    z-index: 20;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    padding: 25px;
+    overflow: hidden;
+
+    background:
+        radial-gradient(circle at 50% 45%, rgba(115, 66, 150, .22), transparent 38%),
+        radial-gradient(ellipse at center, rgba(43, 25, 71, .97), rgba(5, 5, 17, .99));
+
+    transition:
+        opacity 1.2s ease,
+        visibility 1.2s ease;
+}
+
+#pantallaEntrada::before,
+#pantallaEntrada::after {
+    content: "✦";
+    position: absolute;
+    color: rgba(255, 190, 231, .55);
+    pointer-events: none;
+    text-shadow: 0 0 15px var(--rosa);
+    animation: estrellaEntrada 4s ease-in-out infinite;
+}
+
+#pantallaEntrada::before {
+    top: 17%;
+    left: 17%;
+    font-size: 20px;
+}
+
+#pantallaEntrada::after {
+    right: 17%;
+    bottom: 19%;
+    font-size: 27px;
+    animation-delay: 1.5s;
+}
+
+#pantallaEntrada.oculta {
+    opacity: 0;
+    visibility: hidden;
+    pointer-events: none;
+}
+
+.entrada-contenido {
+    position: relative;
+    z-index: 2;
+    width: min(500px, 100%);
+    text-align: center;
+    animation: aparecerEntrada 1.5s ease both;
+}
+
+.entrada-corazon {
+    display: inline-block;
+    color: var(--rosa);
+    font-size: 82px;
+    line-height: 1.2;
+
+    text-shadow:
+        0 0 12px #ff69b4,
+        0 0 30px #ff69b4,
+        0 0 65px #a65cff,
+        0 0 100px rgba(166, 92, 255, .5);
+
+    animation: latidoCorazon 2s ease-in-out infinite;
+}
+
+.sobrelinea {
+    color: var(--azul);
+    font-size: 11px;
+    letter-spacing: 5px;
+    margin-top: 15px;
+    text-shadow: 0 0 15px rgba(169, 197, 255, .5);
+}
+
+.entrada-contenido h1 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: clamp(45px, 9vw, 75px);
+    font-weight: 500;
+    line-height: 1.05;
+    margin: 14px 0;
+
+    background: linear-gradient(
+        100deg,
+        #ffb4df,
+        #c1caff,
+        #e8aaff,
+        #ffb4df
+    );
+
+    background-size: 250% auto;
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+
+    animation: brilloTitulo 7s linear infinite;
+
+    filter: drop-shadow(0 0 12px rgba(221, 157, 255, .22));
+}
+
+.entrada-descripcion {
+    color: #ded8ed;
+    font-size: 13px;
+    line-height: 1.9;
+    margin: 18px auto 32px;
+    max-width: 340px;
+}
+
+#btnEntrar {
+    position: relative;
+    overflow: hidden;
+
+    border: 1px solid rgba(255, 190, 231, .75);
+    border-radius: 40px;
+
+    padding: 16px 30px;
+
+    color: white;
+    font-family: 'Poppins', sans-serif;
+    font-size: 11px;
+    font-weight: 500;
+    letter-spacing: 2px;
+
+    background: linear-gradient(120deg, #b94d9b, #675ac5);
+
+    box-shadow:
+        0 0 20px rgba(211, 103, 218, .35),
+        0 0 45px rgba(137, 105, 255, .12),
+        inset 0 0 15px rgba(255, 255, 255, .08);
+
+    cursor: pointer;
+
+    transition:
+        transform .35s ease,
+        box-shadow .35s ease,
+        border-color .35s ease;
+}
+
+#btnEntrar::before {
+    content: "";
+    position: absolute;
+    top: -50%;
+    left: -100%;
+    width: 60%;
+    height: 200%;
+    transform: rotate(25deg);
+
+    background: linear-gradient(
+        90deg,
+        transparent,
+        rgba(255, 255, 255, .3),
+        transparent
+    );
+
+    transition: left .7s ease;
+}
+
+#btnEntrar:hover::before {
+    left: 150%;
+}
+
+#btnEntrar:hover {
+    transform: translateY(-3px) scale(1.04);
+
+    border-color: #ffd3f0;
+
+    box-shadow:
+        0 0 25px rgba(225, 122, 229, .55),
+        0 0 60px rgba(137, 105, 255, .25);
+}
+
+#btnEntrar:active {
+    transform: scale(.97);
+}
+
+.entrada-pie {
+    margin-top: 25px;
+    color: #b5a9cc;
+    font-size: 10px;
+    letter-spacing: 1px;
+    animation: parpadeoSuave 3s ease-in-out infinite;
+}
+
+/* ==========================================
+   5. ENCABEZADO
+========================================== */
+
+.encabezado-universo {
+    position: absolute;
+    z-index: 5;
+    top: 25px;
+    left: 30px;
+    right: 30px;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    pointer-events: none;
+}
+
+.marca-universo {
+    font-size: 15px;
+    font-weight: 600;
+    letter-spacing: 3px;
+
+    color: #fff1fc;
+
+    text-shadow:
+        0 0 10px rgba(215, 123, 232, .75),
+        0 0 25px rgba(215, 123, 232, .3);
+}
+
+.marca-universo span {
+    display: inline-block;
+    color: var(--rosa);
+    animation: latidoCorazon 2.5s infinite;
+}
+
+.indicador-universo {
+    font-size: 9px;
+    letter-spacing: 3px;
+    color: #c5b9e6;
+    text-shadow: 0 0 12px rgba(169, 197, 255, .4);
+}
+
+/* ==========================================
+   6. INSTRUCCIONES
+========================================== */
+
+.instrucciones {
+    position: absolute;
+    z-index: 5;
+
+    left: 50%;
+    bottom: 28px;
+    transform: translateX(-50%);
+
+    display: flex;
+    gap: 22px;
+    justify-content: center;
+    align-items: center;
+
+    width: max-content;
+    max-width: 90%;
+
+    padding: 10px 19px;
+
+    color: rgba(230, 221, 255, .85);
+    font-size: 9px;
+    letter-spacing: .5px;
+
+    background: rgba(17, 13, 39, .48);
+    border: 1px solid rgba(207, 174, 255, .12);
+    border-radius: 30px;
+
+    backdrop-filter: blur(9px);
+    -webkit-backdrop-filter: blur(9px);
+
+    pointer-events: none;
+}
+
+.instrucciones span {
+    white-space: nowrap;
+    text-shadow: 0 0 10px rgba(190, 150, 255, .3);
+}
+
+/* ==========================================
+   7. CONTROLES DE MÚSICA
+========================================== */
+
+.controles-musica {
+    position: absolute;
+    z-index: 7;
+
+    left: 25px;
+    bottom: 25px;
+
+    display: flex;
+    align-items: center;
+    gap: 12px;
+
+    padding: 10px 16px;
+
+    border: 1px solid rgba(216, 177, 255, .28);
+    border-radius: 35px;
+
+    background: linear-gradient(
+        135deg,
+        rgba(28, 19, 55, .88),
+        rgba(15, 11, 35, .78)
+    );
+
+    box-shadow:
+        0 8px 30px rgba(0, 0, 0, .2),
+        0 0 20px rgba(196, 115, 224, .08),
+        inset 0 0 15px rgba(255, 255, 255, .025);
+
+    backdrop-filter: blur(16px);
+    -webkit-backdrop-filter: blur(16px);
+}
+
+#btnMusica {
+    flex-shrink: 0;
+
+    display: grid;
+    place-items: center;
+
+    width: 37px;
+    height: 37px;
+
+    border-radius: 50%;
+    border: 1px solid rgba(255, 181, 231, .8);
+
+    color: white;
+    font-size: 14px;
+
+    background: linear-gradient(
+        145deg,
+        rgba(211, 110, 204, .45),
+        rgba(119, 92, 200, .45)
+    );
+
+    box-shadow: 0 0 15px rgba(225, 134, 218, .2);
+
+    cursor: pointer;
+
+    transition: .3s ease;
+}
+
+#btnMusica:hover {
+    transform: scale(1.1);
+    box-shadow: 0 0 25px rgba(255, 145, 208, .55);
+}
+
+#btnMusica:active {
+    transform: scale(.92);
+}
+
+.musica-info {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+.musica-info span {
+    font-size: 8px;
+    font-weight: 500;
+    letter-spacing: 1.2px;
+    color: #f2d8ff;
+}
+
+#volumenMusica {
+    width: 110px;
+    height: 4px;
+
+    accent-color: #df91d7;
+    cursor: pointer;
+}
+
+/* ==========================================
+   8. BOTÓN CENTRAR VISTA
+========================================== */
+
+.boton-vista {
+    position: absolute;
+    z-index: 7;
+
+    right: 25px;
+    bottom: 27px;
+
+    border: 1px solid rgba(192, 175, 255, .4);
+    border-radius: 30px;
+
+    padding: 12px 19px;
+
+    background: rgba(22, 17, 48, .78);
+    color: #e6d5ff;
+
+    font-family: 'Poppins', sans-serif;
+    font-size: 9px;
+    font-weight: 500;
+    letter-spacing: 1px;
+
+    cursor: pointer;
+
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+
+    box-shadow: 0 0 18px rgba(143, 115, 220, .08);
+
+    transition:
+        background .3s ease,
+        transform .3s ease,
+        box-shadow .3s ease;
+}
+
+.boton-vista:hover {
+    background: rgba(137, 89, 190, .55);
+    transform: translateY(-3px);
+    box-shadow: 0 0 22px rgba(174, 128, 255, .25);
+}
+
+.boton-vista:active {
+    transform: scale(.96);
+}
+
+/* ==========================================
+   9. MODAL DE RECUERDOS
+========================================== */
+
+.modal {
+    position: absolute;
+    inset: 0;
+    z-index: 15;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    padding: 20px;
+
+    background: rgba(3, 3, 15, .82);
+
+    backdrop-filter: blur(0);
+    -webkit-backdrop-filter: blur(0);
+
+    opacity: 0;
+    visibility: hidden;
+    pointer-events: none;
+
+    transition:
+        opacity .4s ease,
+        visibility .4s ease,
+        backdrop-filter .4s ease;
+}
+
+.modal.activo {
+    opacity: 1;
+    visibility: visible;
+    pointer-events: auto;
+
+    backdrop-filter: blur(14px);
+    -webkit-backdrop-filter: blur(14px);
+}
+
+.modal-contenido {
+    position: relative;
+
+    width: min(560px, 100%);
+    max-height: 90%;
+
+    overflow-y: auto;
+    overscroll-behavior: contain;
+
+    padding: 30px;
+
+    border: 1px solid rgba(230, 159, 235, .55);
+    border-radius: 25px;
+
+    background:
+        radial-gradient(circle at 50% 0%, rgba(178, 107, 197, .17), transparent 50%),
+        linear-gradient(145deg, #251936, #11152d);
+
+    box-shadow:
+        0 0 35px rgba(194, 91, 209, .18),
+        0 0 90px rgba(112, 91, 210, .13),
+        inset 0 0 25px rgba(255, 255, 255, .025);
+
+    text-align: center;
+
+    transform: translateY(25px) scale(.96);
+    opacity: 0;
+
+    transition:
+        transform .5s cubic-bezier(.2, .8, .2, 1),
+        opacity .4s ease;
+}
+
+.modal.activo .modal-contenido {
+    transform: translateY(0) scale(1);
+    opacity: 1;
+}
+
+.modal-contenido::-webkit-scrollbar {
+    width: 5px;
+}
+
+.modal-contenido::-webkit-scrollbar-track {
+    background: rgba(255, 255, 255, .04);
+    border-radius: 10px;
+}
+
+.modal-contenido::-webkit-scrollbar-thumb {
+    background: linear-gradient(#e89bdc, #9a83e8);
+    border-radius: 10px;
+}
+
+.modal-cerrar {
+    position: absolute;
+    top: 12px;
+    right: 14px;
+
+    display: grid;
+    place-items: center;
+
+    width: 36px;
+    height: 36px;
+
+    border: 1px solid rgba(255, 255, 255, .12);
+    border-radius: 50%;
+
+    background: rgba(255, 255, 255, .09);
+    color: white;
+
+    font-size: 24px;
+    line-height: 1;
+
+    cursor: pointer;
+    z-index: 2;
+
+    transition:
+        background .3s ease,
+        transform .3s ease,
+        border-color .3s ease;
+}
+
+.modal-cerrar:hover {
+    background: rgba(255, 115, 190, .25);
+    border-color: rgba(255, 170, 220, .5);
+    transform: rotate(90deg);
+}
+
+/* ==========================================
+   10. FOTOGRAFÍAS
+========================================== */
+
+.recuerdo-imagen {
+    display: block;
+
+    width: 100%;
+    max-height: 58vh;
+
+    object-fit: contain;
+
+    border-radius: 15px;
+    margin: 12px auto 20px;
+
+    background: rgba(0, 0, 0, .2);
+
+    box-shadow:
+        0 0 20px rgba(231, 128, 218, .18),
+        0 12px 35px rgba(0, 0, 0, .25);
+
+    animation: imagenRecuerdo 1s ease both;
+}
+
+.recuerdo-titulo {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: clamp(27px, 5vw, 34px);
+    font-weight: 500;
+
+    color: #ffc0e7;
+
+    margin: 12px 0;
+
+    text-shadow: 0 0 15px rgba(255, 145, 208, .25);
+}
+
+.recuerdo-texto {
+    font-size: 13px;
+    line-height: 2;
+
+    color: #e5ddef;
+
+    white-space: pre-line;
+    overflow-wrap: anywhere;
+}
+
+/* ==========================================
+   11. REPRODUCTOR DE VIDEO
+========================================== */
+
+.video-reproductor {
+    display: block;
+
+    width: 100%;
+    max-height: 60vh;
+
+    border: 1px solid rgba(255, 174, 224, .25);
+    border-radius: 15px;
+
+    background: #000;
+
+    margin: 20px 0;
+
+    box-shadow:
+        0 0 25px rgba(219, 117, 213, .15),
+        0 10px 30px rgba(0, 0, 0, .25);
+}
+
+/* ==========================================
+   12. PANTALLA DE CARGA
+========================================== */
+
+#cargando {
+    position: absolute;
+    inset: 0;
+    z-index: 30;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 15px;
+
+    background:
+        radial-gradient(circle at center, #211638, #090817 70%);
+
+    color: #e9c9ff;
+    font-size: 12px;
+    letter-spacing: 1px;
+
+    transition:
+        opacity .7s ease,
+        visibility .7s ease;
+}
+
+#cargando.oculto {
+    opacity: 0;
+    visibility: hidden;
+    pointer-events: none;
+}
+
+.cargando-corazon {
+    font-size: 60px;
+    color: #ff8ecf;
+
+    text-shadow:
+        0 0 15px #ff69b4,
+        0 0 35px #a65cff;
+
+    animation: latidoCorazon 1.2s ease-in-out infinite;
+}
+
+/* ==========================================
+   13. AVISO DE INTERACCIÓN
+========================================== */
+
+#avisoInteraccion {
+    position: absolute;
+    z-index: 5;
+
+    left: 50%;
+    top: 90px;
+    transform: translateX(-50%);
+
+    padding: 10px 20px;
+
+    border: 1px solid rgba(220, 173, 255, .2);
+    border-radius: 30px;
+
+    background: rgba(24, 18, 47, .75);
+
+    color: #f3d8ff;
+    font-size: 10px;
+    letter-spacing: .3px;
+    white-space: nowrap;
+
+    box-shadow: 0 0 20px rgba(188, 121, 225, .12);
+
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+
+    pointer-events: none;
+
+    transition:
+        opacity .5s ease,
+        transform .5s ease;
+}
+
+#avisoInteraccion.oculto {
+    opacity: 0;
+    transform: translate(-50%, -10px);
+}
+
+/* ==========================================
+   14. ANIMACIONES
+========================================== */
+
+@keyframes latidoCorazon {
+    0%, 100% {
+        transform: scale(1);
+    }
+
+    50% {
+        transform: scale(1.13);
+    }
+}
+
+@keyframes aparecerEntrada {
+    from {
+        opacity: 0;
+        transform: translateY(30px) scale(.97);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0) scale(1);
+    }
+}
+
+@keyframes brilloTitulo {
+    from {
+        background-position: 0% center;
+    }
+
+    to {
+        background-position: 250% center;
+    }
+}
+
+@keyframes atmosferaRespira {
+    from {
+        filter: brightness(.85);
+    }
+
+    to {
+        filter: brightness(1.2);
+    }
+}
+
+@keyframes nubeFlotante {
+    from {
+        transform: translate(0, 0) scale(1);
+    }
+
+    to {
+        transform: translate(35px, -25px) scale(1.2);
+    }
+}
+
+@keyframes estrellaEntrada {
+    0%, 100% {
+        opacity: .3;
+        transform: scale(.8) rotate(0deg);
+    }
+
+    50% {
+        opacity: 1;
+        transform: scale(1.3) rotate(45deg);
+    }
+}
+
+@keyframes parpadeoSuave {
+    0%, 100% {
+        opacity: .65;
+    }
+
+    50% {
+        opacity: 1;
+    }
+}
+
+@keyframes imagenRecuerdo {
+    from {
+        opacity: 0;
+        transform: scale(.97);
+    }
+
+    to {
+        opacity: 1;
+        transform: scale(1);
+    }
+}
+
+/* ==========================================
+   15. PANTALLAS PEQUEÑAS
+========================================== */
+
+@media (max-width: 650px) {
+
+    .encabezado-universo {
+        top: 17px;
+        left: 17px;
+        right: 17px;
+    }
+
+    .indicador-universo {
+        font-size: 7px;
+        letter-spacing: 1px;
+    }
+
+    .marca-universo {
+        font-size: 12px;
+    }
+
+    .instrucciones {
+        bottom: 90px;
+
+        flex-direction: column;
+        align-items: center;
+        gap: 5px;
+
+        font-size: 8px;
+        padding: 9px 15px;
+    }
+
+    .controles-musica {
+        left: 12px;
+        bottom: 12px;
+        padding: 7px 10px;
+        gap: 9px;
+    }
+
+    #btnMusica {
+        width: 34px;
+        height: 34px;
+    }
+
+    #volumenMusica {
+        width: 85px;
+    }
+
+    .boton-vista {
+        right: 12px;
+        bottom: 17px;
+        padding: 10px 12px;
+        font-size: 8px;
+    }
+
+    #avisoInteraccion {
+        top: 65px;
+        font-size: 8px;
+        max-width: 90%;
+        text-align: center;
+    }
+
+    .modal {
+        padding: 12px;
+    }
+
+    .modal-contenido {
+        padding: 25px 18px;
+        max-height: 88%;
+    }
+
+    .recuerdo-texto {
+        font-size: 12px;
+    }
+
+    .entrada-corazon {
+        font-size: 70px;
+    }
+}
+
+/* ==========================================
+   16. REDUCIR MOVIMIENTO SI SE SOLICITA
+========================================== */
+
+@media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+        animation-duration: .01ms !important;
+        animation-iteration-count: 1 !important;
+        scroll-behavior: auto !important;
+    }
+}
+
+/* ==========================================
+   BOTÓN REGRESAR AL INICIO
+========================================== */
+
+.boton-regresar-inicio {
+    position: absolute;
+    z-index: 10;
+    top: 75px;
+    right: 25px;
+
+    display: flex;
+    align-items: center;
+    gap: 9px;
+
+    padding: 11px 17px;
+
+    border: 1px solid rgba(255, 174, 224, .4);
+    border-radius: 30px;
+
+    background: rgba(22, 17, 48, .82);
+    color: #ffe3f5;
+
+    font-family: 'Poppins', sans-serif;
+    font-size: 9px;
+    font-weight: 500;
+    letter-spacing: 1px;
+
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+
+    box-shadow: 0 0 20px rgba(255, 145, 208, .12);
+
+    cursor: pointer;
+    transition: .3s ease;
+}
+
+.boton-regresar-inicio:hover {
+    transform: translateY(-3px);
+    background: rgba(170, 83, 164, .45);
+    box-shadow: 0 0 25px rgba(255, 145, 208, .3);
+}
+
+.boton-regresar-inicio:active {
+    transform: scale(.95);
+}
+
+@media (max-width: 650px) {
+    .boton-regresar-inicio {
+        top: 58px;
+        right: 12px;
+        padding: 9px 12px;
+        font-size: 8px;
+    }
+}
+
+/* ==========================================
+   BOTÓN VOLVER AL INICIO - VERSIÓN PREMIUM
+========================================== */
+
+.boton-regresar-inicio {
+    top: 85px;
+    right: 30px;
+
+    gap: 12px;
+    padding: 15px 25px;
+
+    border: 1px solid rgba(255, 174, 224, .75);
+    border-radius: 40px;
+
+    font-size: 12px;
+    font-weight: 600;
+    letter-spacing: 1.5px;
+
+    background: linear-gradient(
+        135deg,
+        rgba(180, 77, 157, .82),
+        rgba(91, 75, 165, .88)
+    );
+
+    box-shadow:
+        0 0 18px rgba(255, 145, 208, .25),
+        0 0 38px rgba(165, 115, 255, .15),
+        inset 0 0 15px rgba(255, 255, 255, .08);
+
+    animation: botonFlotante 4s ease-in-out infinite;
+}
+
+.boton-regresar-inicio:hover {
+    transform: scale(1.08);
+    box-shadow:
+        0 0 25px rgba(255, 145, 208, .6),
+        0 0 55px rgba(165, 115, 255, .3);
+}
+
+@keyframes botonFlotante {
+    0%, 100% {
+        box-shadow: 0 0 18px rgba(255, 145, 208, .25);
+    }
+
+    50% {
+        box-shadow: 0 0 30px rgba(255, 145, 208, .55);
+    }
+}
+
+@media (max-width: 650px) {
+    .boton-regresar-inicio {
+        top: 58px;
+        right: 12px;
+        padding: 12px 16px;
+        font-size: 10px;
+    }
+}
+
+/* ==========================================
+   CORAZONES FLOTANTES
+========================================== */
+
+.decoraciones-vivas {
+    position: absolute;
+    inset: 0;
+    z-index: 2;
+    overflow: hidden;
+    pointer-events: none;
+}
+
+.corazon-flotante {
+    position: absolute;
+    bottom: -50px;
+    left: var(--posicion);
+
+    color: var(--color-corazon);
+    font-size: var(--tamano);
+
+    opacity: 0;
+    text-shadow:
+        0 0 10px currentColor,
+        0 0 25px currentColor,
+        0 0 45px currentColor;
+
+    animation: corazonSube var(--duracion) linear forwards;
+}
+
+@keyframes corazonSube {
+    0% {
+        transform: translate3d(0, 0, 0) rotate(-15deg) scale(.6);
+        opacity: 0;
+    }
+
+    15% {
+        opacity: .8;
+    }
+
+    50% {
+        transform: translate3d(var(--movimiento), -50vh, 0) rotate(15deg) scale(1);
+        opacity: .7;
+    }
+
+    85% {
+        opacity: .5;
+    }
+
+    100% {
+        transform: translate3d(calc(var(--movimiento) * -1), -110vh, 0) rotate(35deg) scale(.7);
+        opacity: 0;
+    }
+}
+
+/* ==========================================
+   ESTRELLAS FUGACES
+========================================== */
+
+.estrella-fugaz {
+    position: absolute;
+    top: var(--altura);
+    left: var(--inicio);
+
+    width: var(--longitud);
+    height: 2px;
+
+    border-radius: 50%;
+
+    background: linear-gradient(
+        90deg,
+        transparent,
+        rgba(255, 255, 255, .95),
+        #ffc0e7,
+        transparent
+    );
+
+    box-shadow:
+        0 0 8px #fff,
+        0 0 18px #ff91d0,
+        0 0 30px #a9c5ff;
+
+    opacity: 0;
+    transform: rotate(-25deg);
+
+    animation: fugazMovimiento var(--duracion-fugaz) ease-out forwards;
+}
+
+.estrella-fugaz::before {
+    content: "";
+    position: absolute;
+    right: 0;
+    top: 50%;
+
+    width: 5px;
+    height: 5px;
+
+    border-radius: 50%;
+    background: white;
+
+    transform: translateY(-50%);
+
+    box-shadow:
+        0 0 10px white,
+        0 0 20px #ffb4df;
+}
+
+@keyframes fugazMovimiento {
+    0% {
+        transform: translate3d(0, 0, 0) rotate(-25deg);
+        opacity: 0;
+    }
+
+    10% {
+        opacity: 1;
+    }
+
+    75% {
+        opacity: .9;
+    }
+
+    100% {
+        transform: translate3d(-65vw, 40vh, 0) rotate(-25deg);
+        opacity: 0;
+    }
+}
+
+/* ==========================================
+   LLUVIA DE ESTRELLAS FUGACES
+========================================== */
+
+.estrella-fugaz {
+    position: absolute;
+    top: var(--altura);
+    left: var(--inicio);
+
+    width: var(--longitud);
+    height: 2px;
+
+    border-radius: 50%;
+
+    background: linear-gradient(
+        90deg,
+        transparent,
+        rgba(255,255,255,.95),
+        #ffc0e7,
+        #a9c5ff,
+        transparent
+    );
+
+    box-shadow:
+        0 0 8px #fff,
+        0 0 18px #ff91d0,
+        0 0 30px #a9c5ff;
+
+    opacity: 0;
+    transform: rotate(-25deg);
+
+    animation: fugazMovimiento var(--duracion-fugaz) ease-out forwards;
+    will-change: transform, opacity;
+}
+
+.estrella-fugaz::before {
+    content: "";
+    position: absolute;
+    right: 0;
+    top: 50%;
+
+    width: 6px;
+    height: 6px;
+
+    border-radius: 50%;
+    background: white;
+
+    transform: translateY(-50%);
+
+    box-shadow:
+        0 0 10px white,
+        0 0 20px #ffb4df,
+        0 0 35px #a9c5ff;
+}
+
+@keyframes fugazMovimiento {
+    0% {
+        transform: translate3d(0, 0, 0) rotate(-25deg);
+        opacity: 0;
+    }
+
+    10% {
+        opacity: 1;
+    }
+
+    75% {
+        opacity: .9;
+    }
+
+    100% {
+        transform: translate3d(-65vw, 40vh, 0) rotate(-25deg);
+        opacity: 0;
+    }
+}
+
+/* ==========================================
+   FRASES ROMÁNTICAS FLOTANTES
+========================================== */
+
+.frase-universo {
+    position: absolute;
+
+    left: var(--frase-x);
+    top: var(--frase-y);
+
+    max-width: 260px;
+    text-align: center;
+
+    font-family: 'Cormorant Garamond', serif;
+    font-size: clamp(17px, 2vw, 25px);
+    font-weight: 500;
+    letter-spacing: 1.5px;
+
+    color: var(--frase-color);
+
+    text-shadow:
+        0 0 8px currentColor,
+        0 0 20px currentColor,
+        0 0 35px rgba(188, 151, 255, .5);
+
+    opacity: 0;
+
+    pointer-events: none;
+
+    animation: fraseFlotante var(--frase-duracion) ease-in-out forwards;
+
+    will-change: transform, opacity;
+}
+
+@keyframes fraseFlotante {
+    0% {
+        opacity: 0;
+        transform: translateY(25px) scale(.9);
+        filter: blur(5px);
+    }
+
+    15% {
+        opacity: .85;
+        filter: blur(0);
+    }
+
+    45% {
+        opacity: 1;
+        transform: translateY(-12px) scale(1);
+    }
+
+    75% {
+        opacity: .8;
+        transform: translateY(-25px) scale(1.02);
+    }
+
+    100% {
+        opacity: 0;
+        transform: translateY(-55px) scale(.95);
+        filter: blur(3px);
+    }
+}
+
+@media (max-width: 650px) {
+    .frase-universo {
+        max-width: 190px;
+        font-size: 17px;
+    }
+}
+
+/* ==========================================
+   EXPLOSIÓN DE TE AMO ❤️
+========================================== */
+
+.te-amo-explosion {
+    position: absolute;
+    z-index: 4;
+
+    transform: translate(-50%, -50%);
+
+    color: var(--color-te-amo);
+
+    font-family: 'Cormorant Garamond', serif;
+    font-size: var(--tamano-te-amo);
+    font-weight: 700;
+    letter-spacing: 2px;
+    white-space: nowrap;
+
+    text-shadow:
+        0 0 8px currentColor,
+        0 0 18px currentColor,
+        0 0 32px rgba(255, 150, 220, .8);
+
+    pointer-events: none;
+
+    animation:
+        explosionTeAmo var(--duracion-te-amo)
+        ease-out var(--retraso-te-amo) forwards;
+
+    will-change: transform, opacity;
+}
+
+@keyframes explosionTeAmo {
+
+    0% {
+        opacity: 0;
+        transform: translate(-50%, -50%) scale(.2);
+    }
+
+    15% {
+        opacity: 1;
+    }
+
+    65% {
+        opacity: 1;
+    }
+
+    100% {
+        opacity: 0;
+        transform:
+            translate(
+                calc(-50% + var(--movimiento-x)),
+                calc(-50% + var(--movimiento-y))
+            )
+            scale(1.4);
+    }
+}
+
+/* Destello que nace en el corazón */
+
+.explosion-corazon {
+    position: absolute;
+    z-index: 3;
+
+    width: 25px;
+    height: 25px;
+
+    border: 3px solid rgba(255, 190, 235, .95);
+    border-radius: 50%;
+
+    transform: translate(-50%, -50%);
+
+    box-shadow:
+        0 0 20px #ff91d0,
+        0 0 45px #c58aff,
+        0 0 80px #ffffff;
+
+    pointer-events: none;
+
+    animation: destelloCorazon .9s ease-out forwards;
+}
+
+@keyframes destelloCorazon {
+
+    0% {
+        opacity: 1;
+        width: 20px;
+        height: 20px;
+    }
+
+    100% {
+        opacity: 0;
+        width: 260px;
+        height: 260px;
+    }
+}
+
+
+/* ==========================================
+   LILY SUGAR — ADAPTACIÓN MÓVIL
+   NUESTRO UNIVERSO 3D ♡
+========================================== */
+
+@media screen and (max-width: 650px) {
+
+    html,
+    body,
+    #universo {
+        width: 100%;
+        height: 100%;
+        height: 100dvh;
+        overflow: hidden;
+    }
+
+    #escena3D {
+        position: absolute;
+        inset: 0;
+        width: 100%;
+        height: 100%;
+    }
+
+    #escena3D canvas {
+        width: 100%;
+        height: 100%;
+        touch-action: none;
+    }
+
+    /* ATMÓSFERA */
+
+    .fondo-brillante::before,
+    .fondo-brillante::after {
+        width: 65vw;
+        height: 65vw;
+        min-width: 200px;
+        min-height: 200px;
+        filter: blur(65px);
+    }
+
+    /* PANTALLA DE ENTRADA */
+
+    #pantallaEntrada {
+        padding: 20px 18px;
+    }
+
+    .entrada-contenido {
+        width: 100%;
+        max-width: 420px;
+    }
+
+    .entrada-corazon {
+        font-size: clamp(55px, 17vw, 75px);
+    }
+
+    .sobrelinea {
+        font-size: 9px;
+        letter-spacing: 3px;
+        margin-top: 12px;
+    }
+
+    .entrada-contenido h1 {
+        font-size: clamp(42px, 12vw, 60px);
+        line-height: 1.08;
+        margin: 12px 0;
+    }
+
+    .entrada-descripcion {
+        max-width: 310px;
+        font-size: 12px;
+        line-height: 1.75;
+        margin: 15px auto 25px;
+    }
+
+    #btnEntrar {
+        max-width: 100%;
+        padding: 15px 24px;
+        font-size: 10px;
+        letter-spacing: 1.5px;
+    }
+
+    .entrada-pie {
+        margin-top: 20px;
+        font-size: 9px;
+    }
+
+    /* ENCABEZADO */
+
+    .encabezado-universo {
+        top: 13px;
+        left: 13px;
+        right: 13px;
+        gap: 8px;
+        align-items: flex-start;
+    }
+
+    .marca-universo {
+        font-size: 11px;
+        letter-spacing: 2px;
+    }
+
+    .indicador-universo {
+        font-size: 7px;
+        letter-spacing: 1px;
+        text-align: right;
+    }
+
+    /* AVISO DE INTERACCIÓN */
+
+    #avisoInteraccion {
+        top: 105px;
+        width: max-content;
+        max-width: 90%;
+        padding: 9px 13px;
+        font-size: 8px;
+        line-height: 1.5;
+        white-space: normal;
+        text-align: center;
+    }
+
+    /* INSTRUCCIONES */
+
+    .instrucciones {
+        bottom: 72px;
+        width: max-content;
+        max-width: 88%;
+        padding: 8px 12px;
+        gap: 5px;
+        flex-direction: column;
+        align-items: center;
+        font-size: 8px;
+        line-height: 1.4;
+        text-align: center;
+    }
+
+    .instrucciones span {
+        white-space: normal;
+    }
+
+    /* CONTROLES DE MÚSICA */
+
+    .controles-musica {
+        left: 10px;
+        bottom: 10px;
+        gap: 7px;
+        padding: 7px 9px;
+        border-radius: 28px;
+        max-width: 58%;
+    }
+
+    #btnMusica {
+        width: 34px;
+        height: 34px;
+        font-size: 13px;
+    }
+
+    .musica-info {
+        min-width: 0;
+        gap: 5px;
+    }
+
+    .musica-info span {
+        font-size: 7px;
+        letter-spacing: .6px;
+    }
+
+    #volumenMusica {
+        width: clamp(48px, 15vw, 75px);
+        max-width: 100%;
+    }
+
+    /* BOTÓN CENTRAR VISTA */
+
+    .boton-vista {
+        right: 10px;
+        bottom: 10px;
+        max-width: 38%;
+        padding: 11px 12px;
+        font-size: 8px;
+        letter-spacing: .5px;
+        line-height: 1.4;
+    }
+
+    /* BOTÓN REGRESAR */
+
+    .boton-regresar-inicio {
+        top: 58px;
+        right: 12px;
+        gap: 7px;
+        padding: 11px 14px;
+        font-size: 9px;
+        letter-spacing: .8px;
+        border-radius: 30px;
+    }
+
+    /* MODAL DE RECUERDOS */
+
+    .modal {
+        padding: 12px;
+        align-items: center;
+        justify-content: center;
+    }
+
+    .modal-contenido {
+        width: 100%;
+        max-width: 480px;
+        max-height: 88vh;
+        max-height: 88dvh;
+        padding: 42px 17px 22px;
+        border-radius: 19px;
+        overflow-y: auto;
+        overscroll-behavior: contain;
+    }
+
+    .modal-cerrar {
+        top: 9px;
+        right: 10px;
+        width: 33px;
+        height: 33px;
+        font-size: 22px;
+    }
+
+    /* FOTOGRAFÍAS */
+
+    .recuerdo-imagen {
+        width: 100%;
+        max-height: 48vh;
+        max-height: 48dvh;
+        margin: 10px auto 15px;
+        border-radius: 12px;
+    }
+
+    .recuerdo-titulo {
+        font-size: clamp(25px, 7vw, 31px);
+        line-height: 1.25;
+        margin: 10px 0;
+    }
+
+    .recuerdo-texto {
+        font-size: 12px;
+        line-height: 1.8;
+        overflow-wrap: anywhere;
+    }
+
+    /* VIDEO */
+
+    .video-reproductor {
+        width: 100%;
+        max-height: 45vh;
+        max-height: 45dvh;
+        margin: 15px 0;
+        border-radius: 11px;
+    }
+
+    /* PANTALLA DE CARGA */
+
+    #cargando {
+        padding: 20px;
+        text-align: center;
+        font-size: 11px;
+    }
+
+    .cargando-corazon {
+        font-size: 52px;
+    }
+
+    /* DECORACIONES */
+
+    .corazon-flotante {
+        text-shadow:
+            0 0 8px currentColor,
+            0 0 18px currentColor;
+    }
+
+    .estrella-fugaz {
+        max-width: 55vw;
+    }
+
+    .frase-universo {
+        width: max-content;
+        max-width: 180px;
+        padding: 0 5px;
+        font-size: clamp(15px, 4.5vw, 18px);
+        line-height: 1.4;
+        text-align: center;
+        overflow-wrap: anywhere;
+    }
+
+    .te-amo-explosion {
+        max-width: 90vw;
+        font-size: clamp(18px, 6vw, 30px);
+        letter-spacing: 1px;
+        white-space: normal;
+        text-align: center;
+    }
+
+    .explosion-corazon {
+        max-width: 65vw;
+        max-height: 65vw;
+    }
+}
+
+/* ==========================================
+   CELULARES PEQUEÑOS
+========================================== */
+
+@media screen and (max-width: 380px) {
+
+    #pantallaEntrada {
+        padding: 15px 12px;
+    }
+
+    .entrada-corazon {
+        font-size: 58px;
+    }
+
+    .sobrelinea {
+        font-size: 8px;
+        letter-spacing: 2px;
+    }
+
+    .entrada-contenido h1 {
+        font-size: 41px;
+    }
+
+    .entrada-descripcion {
+        font-size: 11px;
+        line-height: 1.65;
+        margin: 12px auto 20px;
+    }
+
+    #btnEntrar {
+        padding: 13px 19px;
+        font-size: 9px;
+    }
+
+    .marca-universo {
+        font-size: 10px;
+        letter-spacing: 1px;
+    }
+
+    .indicador-universo {
+        font-size: 6px;
+    }
+
+    .controles-musica {
+        max-width: 57%;
+        gap: 5px;
+        padding: 6px 7px;
+    }
+
+    #btnMusica {
+        width: 30px;
+        height: 30px;
+    }
+
+    .musica-info span {
+        font-size: 6px;
+    }
+
+    #volumenMusica {
+        width: 48px;
+    }
+
+    .boton-vista {
+        right: 8px;
+        padding: 10px 9px;
+        font-size: 7px;
+    }
+
+    .instrucciones {
+        bottom: 65px;
+        max-width: 85%;
+        font-size: 7px;
+    }
+
+    .boton-regresar-inicio {
+        top: 55px;
+        right: 9px;
+        padding: 9px 11px;
+        font-size: 8px;
+    }
+
+    #avisoInteraccion {
+        top: 100px;
+        font-size: 7px;
+    }
+
+    .modal {
+        padding: 8px;
+    }
+
+    .modal-contenido {
+        padding: 40px 13px 18px;
+        max-height: 86vh;
+        max-height: 86dvh;
+    }
+
+    .recuerdo-titulo {
+        font-size: 25px;
+    }
+
+    .recuerdo-texto {
+        font-size: 11px;
+        line-height: 1.7;
+    }
+
+    .recuerdo-imagen {
+        max-height: 43vh;
+        max-height: 43dvh;
+    }
+
+    .video-reproductor {
+        max-height: 40vh;
+        max-height: 40dvh;
+    }
+}
+
+/* ==========================================
+   FIN ADAPTACIÓN MÓVIL - UNIVERSO 3D
+========================================== */
