@@ -30,7 +30,7 @@ document.addEventListener("DOMContentLoaded", function () {
     // CONFIGURACIÓN
 
     const IMAGEN = "imagenes/rompecabezas-07.png";
-    const RUTA_MUSICA = "musica/easter-07.mp3";
+    const RUTA_MUSICA = "MUSICA/easter-07.mp3";
 
     const TOTAL_PIEZAS = 16;
 
