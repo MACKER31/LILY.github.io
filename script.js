@@ -522,7 +522,7 @@ const notaSecreta01 =
 const cerrarNota01 =
     document.getElementById("cerrarNota01");
 
-const musicaEaster01 = new Audio("musica/easter-01.mp3");
+const musicaEaster01 = new Audio("MUSICA/easter-01.mp3");
 
 musicaEaster01.loop = true;
 
@@ -614,7 +614,7 @@ const imagenCofreAbierto08 =
     "imagenes/cofre-abierto.png";
 
 const musicaEaster08 =
-    new Audio("musica/easter-08.mp3");
+    new Audio("MUSICA/easter-08.mp3");
 
 musicaEaster08.loop = true;
 
