@@ -2304,7 +2304,7 @@ if (tarjetaAlbum09) {
             document.getElementById("iconoSecreto04");
 
         const musica04 =
-            new Audio("./musica/easter-04.mp3");
+            new Audio("MUSICA/easter-04.mp3");
 
         musica04.loop = true;
         musica04.preload = "auto";
